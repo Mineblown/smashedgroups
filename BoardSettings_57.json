@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796831888525,
+      "updatedAt": 1796831922747,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Welcome to Drinking Night",
+            "titleValue": "Willkommen auf Kartoffelbeet",
             "textValue": "Prost! (Drink 1)",
             "textSizing": "auto",
             "titleFontSize": 21.6841497,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:58:08.130Z"
+  "updatedAt": "2026-12-09T15:58:42.737Z"
 }
