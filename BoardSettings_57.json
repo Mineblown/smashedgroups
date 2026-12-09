@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796843721792,
+      "updatedAt": 1796843724720,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "-",
+            "titleValue": "Give/Drink",
             "textValue": "Double the amount ",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T19:15:21.483Z"
+  "updatedAt": "2026-12-09T19:15:24.416Z"
 }
