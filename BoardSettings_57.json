@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796847793203,
+      "updatedAt": 1796847821954,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "ALPHA!!!",
-            "textValue": "Howl for 5 sec or move back 2",
+            "titleValue": "ACE!",
+            "textValue": "-",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T20:23:14.924Z"
+  "updatedAt": "2026-12-09T20:23:43.666Z"
 }
