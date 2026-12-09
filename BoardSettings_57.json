@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796832254306,
+      "updatedAt": 1796832255748,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Willkommen auf Kartoffelbeet",
+            "titleValue": "Movieworld",
             "textValue": "Prost! (Drink 1)",
             "textSizing": "auto",
             "titleFontSize": 21.6841497,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:04:14.002Z"
+  "updatedAt": "2026-12-09T16:04:15.491Z"
 }
