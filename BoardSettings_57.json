@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833576951,
+      "updatedAt": 1796833584621,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Shitty!",
-            "textValue": "Roll how many times you got called a Hurensohn (drink)",
+            "textValue": "Multiplier 6",
             "textSizing": "auto",
             "titleFontSize": 32.4071752,
             "bodyFontSize": 25.143498,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:26:16.583Z"
+  "updatedAt": "2026-12-09T16:26:24.246Z"
 }
