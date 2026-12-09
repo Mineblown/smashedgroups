@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796841746613,
+      "updatedAt": 1796841752624,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Lucky you",
-            "textValue": "-",
+            "textValue": "move back 2",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T18:42:26.404Z"
+  "updatedAt": "2026-12-09T18:42:32.390Z"
 }
