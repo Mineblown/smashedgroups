@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796837555371,
+      "updatedAt": 1796837752179,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Holy Shit",
-            "textValue": "Someone told a crazy story about how they pet died (Chug 5s)",
+            "titleValue": "-",
+            "textValue": "-",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T17:32:35.031Z"
+  "updatedAt": "2026-12-09T17:35:51.896Z"
 }
