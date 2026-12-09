@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796850088158,
+      "updatedAt": 1796850093518,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Shitty Solo",
-            "textValue": "Play one round Shitty (Game paused till you back on this space)",
+            "textValue": "Play one round Shitty\n(Game paused till you back on this space)",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T21:01:29.852Z"
+  "updatedAt": "2026-12-09T21:01:35.216Z"
 }
