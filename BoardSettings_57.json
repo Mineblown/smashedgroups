@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796846241683,
+      "updatedAt": 1796846254483,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Truth",
-            "textValue": "did you slept in a public? Drink 6",
+            "titleValue": "-",
+            "textValue": "-",
             "textSizing": "auto",
-            "titleFontSize": 32.3582464,
-            "bodyFontSize": 25.105535999999997,
+            "titleFontSize": 32.344511999999995,
+            "bodyFontSize": 25.09488,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T19:57:23.372Z"
+  "updatedAt": "2026-12-09T19:57:36.174Z"
 }
