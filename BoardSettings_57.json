@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796832337790,
+      "updatedAt": 1796832340454,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Portal back",
-            "textValue": "Group shot to get started",
+            "textValue": "Go back to your last Hop (Drink 3)",
             "textSizing": "auto",
             "titleFontSize": 21.79192182,
             "bodyFontSize": 16.907525550000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:05:37.449Z"
+  "updatedAt": "2026-12-09T16:05:40.909Z"
 }
