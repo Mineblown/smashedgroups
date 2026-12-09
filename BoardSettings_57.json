@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796848233683,
+      "updatedAt": 1796848243359,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Roll the dice 3x",
-            "textValue": "Give the lowest, take the highest",
+            "textValue": "give the lowest, take the highest",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T20:30:35.419Z"
+  "updatedAt": "2026-12-09T20:30:45.107Z"
 }
