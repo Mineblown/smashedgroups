@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833052241,
+      "updatedAt": 1796833057527,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "\"THE\" Movieworld",
-            "textValue": "Maybe it's getting Hot? (drink 2)",
+            "textValue": "Maybe it's getting hot? (drink 2)",
             "textSizing": "auto",
             "titleFontSize": 21.761985120000002,
             "bodyFontSize": 16.884298800000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:17:32.210Z"
+  "updatedAt": "2026-12-09T16:17:37.145Z"
 }
