@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796832705361,
+      "updatedAt": 1796832711476,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 151.012,
-          "spawnHeight": 151.012,
+          "spawnWidth": 150.784,
+          "spawnHeight": 150.78400000000002,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Bad Trolls",
-            "textValue": "Roll how many times you got called a Hurensohn (Resulted 2x )",
+            "titleValue": "Ssshhhh!",
+            "textValue": "Your Partner fell asleep drink for him\n(x2 shots given)",
             "textSizing": "auto",
-            "titleFontSize": 32.4071752,
-            "bodyFontSize": 25.143498,
+            "titleFontSize": 32.358246400000006,
+            "bodyFontSize": 25.105536000000004,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 151.012,
-            "height": 151.012
+            "width": 150.784,
+            "height": 150.78400000000002
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:11:45.091Z"
+  "updatedAt": "2026-12-09T16:11:51.692Z"
 }
