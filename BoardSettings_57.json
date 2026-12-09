@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796834533964,
+      "updatedAt": 1796834536676,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "CrAsHeR",
+            "titleValue": "Beerpong!",
             "textValue": "You have to restart your VR\n(skip your turn)",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:42:13.589Z"
+  "updatedAt": "2026-12-09T16:42:16.461Z"
 }
