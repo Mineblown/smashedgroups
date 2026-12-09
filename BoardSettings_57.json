@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833036782,
+      "updatedAt": 1796833042853,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 296.80060000000003,
-          "spawnHeight": 101.40720000000002,
+          "spawnWidth": 150.841,
+          "spawnHeight": 150.841,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Willkommen auf Kartoffelbeet",
-            "textValue": "Prost! (drink 1)",
+            "titleValue": "Good Boy!",
+            "textValue": "Roll how many shots you swollowed (roll)",
             "textSizing": "auto",
-            "titleFontSize": 21.761985120000002,
-            "bodyFontSize": 16.884298800000003,
+            "titleFontSize": 32.3704786,
+            "bodyFontSize": 25.115026500000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff80c0",
+              "surface": "#400080",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 296.80060000000003,
-            "height": 101.40720000000002
+            "width": 150.841,
+            "height": 150.841
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:17:16.449Z"
+  "updatedAt": "2026-12-09T16:17:22.443Z"
 }
