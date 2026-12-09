@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796835812422,
+      "updatedAt": 1796835817698,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Worldhopping",
-            "textValue": "Go through every World from Bottom to Top (2 rolles till you are back)",
+            "textValue": "Go through every World from bottom to top (2 rolles till you are back)",
             "textSizing": "auto",
             "titleFontSize": 31.916302094237235,
             "bodyFontSize": 24.762648176563374,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T17:03:32.107Z"
+  "updatedAt": "2026-12-09T17:03:37.336Z"
 }
