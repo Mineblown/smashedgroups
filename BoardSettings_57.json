@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796832905823,
+      "updatedAt": 1796832908694,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Francis is watching!",
-            "textValue": "-",
+            "textValue": "Shake it for him (Drink 2 for every Butt in the lobby)",
             "textSizing": "auto",
             "titleFontSize": 32.407175200000005,
             "bodyFontSize": 25.143498000000005,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:15:05.765Z"
+  "updatedAt": "2026-12-09T16:15:08.432Z"
 }
