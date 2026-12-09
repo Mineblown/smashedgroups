@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796834735640,
+      "updatedAt": 1796834739637,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Spin the Wheel!",
-            "textValue": "-",
+            "textValue": "Roll 3 times\n1-2 give out 2\n3-5 drink 2\n6 give/drink 2",
             "textSizing": "auto",
             "titleFontSize": 32.4071752,
             "bodyFontSize": 25.143498,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:45:35.264Z"
+  "updatedAt": "2026-12-09T16:45:39.264Z"
 }
