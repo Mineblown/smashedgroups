@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796834909521,
+      "updatedAt": 1796834914099,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "CrAsHeR",
-            "textValue": "You have to restart your VR\n(skip one turn)",
+            "titleValue": "Blackout",
+            "textValue": "Skip 1 Turn\n",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:48:29.173Z"
+  "updatedAt": "2026-12-09T16:48:33.759Z"
 }
