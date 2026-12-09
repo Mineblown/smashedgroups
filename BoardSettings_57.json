@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796832308452,
+      "updatedAt": 1796832310034,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "START",
+            "titleValue": "Portal back",
             "textValue": "Group shot to get started",
             "textSizing": "auto",
-            "titleFontSize": 21.715588599999997,
-            "bodyFontSize": 16.848301499999998,
+            "titleFontSize": 21.79192182,
+            "bodyFontSize": 16.907525550000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:05:08.127Z"
+  "updatedAt": "2026-12-09T16:05:09.691Z"
 }
