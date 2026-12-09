@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796832818463,
+      "updatedAt": 1796832821515,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150.784,
-          "spawnHeight": 150.78400000000002,
+          "spawnWidth": 151.012,
+          "spawnHeight": 151.01200000000003,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Good Boy!",
-            "textValue": "Roll how many shots you swollowed (Roll)",
+            "titleValue": "Francis is watching!",
+            "textValue": "-",
             "textSizing": "auto",
-            "titleFontSize": 32.358246400000006,
-            "bodyFontSize": 25.105536000000004,
+            "titleFontSize": 32.407175200000005,
+            "bodyFontSize": 25.143498000000005,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150.784,
-            "height": 150.78400000000002
+            "width": 151.012,
+            "height": 151.01200000000003
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:13:38.062Z"
+  "updatedAt": "2026-12-09T16:13:41.258Z"
 }
