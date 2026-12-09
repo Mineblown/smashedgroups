@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796827993709,
+      "updatedAt": 1796827996491,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,7 +630,7 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150.2688,
+          "spawnWidth": 140,
           "spawnHeight": 149.76,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
@@ -643,8 +643,8 @@
             "titleValue": "",
             "textValue": "Add instruction",
             "textSizing": "auto",
-            "titleFontSize": 32.19,
-            "bodyFontSize": 24.975,
+            "titleFontSize": 32.138495999999996,
+            "bodyFontSize": 24.935039999999997,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -672,7 +672,7 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150.2688,
+            "width": 140,
             "height": 149.76
           },
           "finish": {
@@ -984,5 +984,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T14:53:14.773Z"
+  "updatedAt": "2026-12-09T14:53:16.303Z"
 }
