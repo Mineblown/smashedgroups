@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796850258340,
+      "updatedAt": 1796850259760,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Roll the dice",
-            "textValue": "-",
+            "textValue": "Give 6x\nDrink 4x",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T21:04:20.054Z"
+  "updatedAt": "2026-12-09T21:04:21.479Z"
 }
