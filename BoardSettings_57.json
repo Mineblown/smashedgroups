@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796848043064,
+      "updatedAt": 1796848049006,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Almost there",
-            "textValue": "-",
+            "textValue": "If you roll the same number again go back 4",
             "textSizing": "auto",
             "titleFontSize": 32.3827108,
             "bodyFontSize": 25.124517,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T20:27:24.732Z"
+  "updatedAt": "2026-12-09T20:27:30.703Z"
 }
