@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833894381,
+      "updatedAt": 1796833898833,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Shitty!",
-            "textValue": "Suit\nPick 3# if you rolll give out if not drink\n",
+            "textValue": "Suit\nPick 3# \nif you roll them give out, if not drink\n",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:31:34.025Z"
+  "updatedAt": "2026-12-09T16:31:38.444Z"
 }
