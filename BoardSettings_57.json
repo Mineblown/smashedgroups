@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796831548817,
+      "updatedAt": 1796831552575,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -533,8 +533,8 @@
             "lineHeight": 1,
             "charSpacing": 1,
             "fontWeight": "bold",
-            "fontStyle": "italic",
-            "underline": false,
+            "fontStyle": "normal",
+            "underline": true,
             "linethrough": false,
             "nextNumber": 1,
             "gradientEnabled": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:52:28.414Z"
+  "updatedAt": "2026-12-09T15:52:32.162Z"
 }
