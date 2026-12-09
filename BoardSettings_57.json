@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796836703635,
+      "updatedAt": 1796836749589,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Horny",
-            "textValue": "Pick one Person who wants Sechs (give 6)",
+            "titleValue": "-",
+            "textValue": "-",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T17:18:23.333Z"
+  "updatedAt": "2026-12-09T17:19:09.277Z"
 }
