@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796850310884,
+      "updatedAt": 1796850313549,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,10 +831,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Don't fall",
-            "textValue": "Stand on one leg till next turn. fail drink 20",
+            "textValue": "Stand on one leg till next turn. Fail drink 20",
             "textSizing": "auto",
-            "titleFontSize": 32.3704786,
-            "bodyFontSize": 25.115026500000003,
+            "titleFontSize": 32.3827108,
+            "bodyFontSize": 25.124517,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T21:05:12.623Z"
+  "updatedAt": "2026-12-09T21:05:15.312Z"
 }
