@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796827935928,
+      "updatedAt": 1796827937622,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -631,7 +631,7 @@
         "quickPresetDefaults": {
           "shape": "hexagon",
           "spawnWidth": 120,
-          "spawnHeight": 130,
+          "spawnHeight": 120.00000000000001,
           "colorMode": "tools",
           "badgePosition": "bottomLeft",
           "badgeShape": "circle"
@@ -795,8 +795,8 @@
             "titleValue": "",
             "textValue": "EVERYONE TAKES 2",
             "textSizing": "auto",
-            "titleFontSize": 26.389999999999997,
-            "bodyFontSize": 20.475,
+            "titleFontSize": 24.36,
+            "bodyFontSize": 18.900000000000002,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -825,7 +825,7 @@
             "surfaceOpacity": 1,
             "styleLinkId": "",
             "width": 120,
-            "height": 130
+            "height": 120.00000000000001
           },
           "start": {
             "shape": "roundedRect",
@@ -984,5 +984,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T14:52:16.278Z"
+  "updatedAt": "2026-12-09T14:52:17.162Z"
 }
