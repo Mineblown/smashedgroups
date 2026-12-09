@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796827839387,
+      "updatedAt": 1796827841853,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -871,7 +871,7 @@
             "titleValue": "Test",
             "textValue": "Test2",
             "textSizing": "custom",
-            "titleFontSize": 96,
+            "titleFontSize": 20,
             "bodyFontSize": 20,
             "titleFontWeight": "normal",
             "titleFontStyle": "normal",
@@ -984,5 +984,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T14:50:38.961Z"
+  "updatedAt": "2026-12-09T14:50:41.414Z"
 }
