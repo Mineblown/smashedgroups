@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796832030290,
+      "updatedAt": 1796832032912,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Drunk Streamer",
-            "textValue": "-",
+            "textValue": "There is a Drunk Streamer in the corner cheers with him (Drink)",
             "textSizing": "auto",
             "titleFontSize": 32.4071752,
             "bodyFontSize": 25.143498,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:00:30.015Z"
+  "updatedAt": "2026-12-09T16:00:32.603Z"
 }
