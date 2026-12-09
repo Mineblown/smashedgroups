@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796848707734,
+      "updatedAt": 1796848716762,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "No Sex",
-            "textValue": "Drink for every \"wholesome\" \navatar in the lobby",
+            "textValue": "Drink for every \"wholesome\" \navatar in\nthe lobby",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T20:38:29.473Z"
+  "updatedAt": "2026-12-09T20:38:38.433Z"
 }
