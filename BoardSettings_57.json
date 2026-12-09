@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796829444173,
+      "updatedAt": 1796829446190,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Willkommen auf Kartoffelbeet",
-            "textValue": "Group shot to get started",
+            "textValue": "Prost drink 1",
             "textSizing": "auto",
             "titleFontSize": 21.599792219089395,
             "bodyFontSize": 16.75845948032798,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:17:23.956Z"
+  "updatedAt": "2026-12-09T15:17:25.887Z"
 }
