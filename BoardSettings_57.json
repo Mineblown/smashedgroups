@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796834011168,
+      "updatedAt": 1796834015244,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Shitty!\nHigher or Lower?",
-            "textValue": "Multiplier 4\n1-3 give\n4-6 drink",
+            "textValue": "\n1-3 give\n4-6 drink",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:33:30.813Z"
+  "updatedAt": "2026-12-09T16:33:34.868Z"
 }
