@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796834790784,
+      "updatedAt": 1796834800929,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 151.05949999999999,
-          "spawnHeight": 151.05949999999999,
+          "spawnWidth": 150.898,
+          "spawnHeight": 150.898,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Good Movie",
-            "textValue": "Damn you are enjoying the Movie fr (do Nothing)",
+            "titleValue": "Good Boy!",
+            "textValue": "Roll how many shots you swollowed",
             "textSizing": "auto",
-            "titleFontSize": 32.4173687,
-            "bodyFontSize": 25.151406749999996,
+            "titleFontSize": 32.3827108,
+            "bodyFontSize": 25.124517,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 151.05949999999999,
-            "height": 151.05949999999999
+            "width": 150.898,
+            "height": 150.898
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:46:30.500Z"
+  "updatedAt": "2026-12-09T16:46:40.545Z"
 }
