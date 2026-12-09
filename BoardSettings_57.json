@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796836599090,
+      "updatedAt": 1796836609006,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "You've tripped",
-            "textValue": "2-6 bad",
+            "textValue": "2-6 bad\n1 very bad (go back 15)",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T17:16:38.755Z"
+  "updatedAt": "2026-12-09T17:16:48.753Z"
 }
