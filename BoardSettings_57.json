@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796843803905,
+      "updatedAt": 1796843830310,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 169.03804582792915,
-          "spawnHeight": 150,
+          "spawnWidth": 150.784,
+          "spawnHeight": 150.784,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Buddyshot!",
-            "textValue": "Drink one with one",
+            "titleValue": "Trio",
+            "textValue": "-",
             "textSizing": "auto",
-            "titleFontSize": 32.19,
-            "bodyFontSize": 24.975,
+            "titleFontSize": 32.3582464,
+            "bodyFontSize": 25.105535999999997,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 169.03804582792915,
-            "height": 150
+            "width": 150.784,
+            "height": 150.784
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T19:16:43.586Z"
+  "updatedAt": "2026-12-09T19:17:10.089Z"
 }
