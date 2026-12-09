@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796845703257,
+      "updatedAt": 1796845709930,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -496,7 +496,7 @@
             "strokeGradientEnabled": false,
             "strokeGradientColor": "#38bdf8",
             "strokeGradientAngle": 0,
-            "spawnWidth": 233.7506240771716,
+            "spawnWidth": 170.82815495432857,
             "spawnHeight": 41,
             "spawnScaleX": 1,
             "spawnScaleY": 1,
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Die Robbe",
-            "textValue": "-",
+            "textValue": "Do the seal! till you roll again",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T19:48:23.021Z"
+  "updatedAt": "2026-12-09T19:48:29.658Z"
 }
