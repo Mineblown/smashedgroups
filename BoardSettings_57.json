@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796829454653,
+      "updatedAt": 1796829457921,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -852,7 +852,7 @@
             "badgeShape": "circle",
             "styleOverrides": {
               "surface": "#ff80c0",
-              "border": "#b8b8ff",
+              "border": "#000000",
               "borderWidth": 3,
               "badge": "#14532d",
               "titleFill": "#ffffff",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:17:34.294Z"
+  "updatedAt": "2026-12-09T15:17:37.499Z"
 }
