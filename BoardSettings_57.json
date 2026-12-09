@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833767665,
+      "updatedAt": 1796833771610,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Boring Lobby",
+            "titleValue": "Shitty!",
             "textValue": "Nothing happens here (do nothing)",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:29:27.426Z"
+  "updatedAt": "2026-12-09T16:29:31.274Z"
 }
