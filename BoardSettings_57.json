@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796831997339,
+      "updatedAt": 1796832000614,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "-",
+            "titleValue": "Drunk Streamer",
             "textValue": "-",
             "textSizing": "auto",
-            "titleFontSize": 32.39634615384616,
-            "bodyFontSize": 25.135096153846163,
+            "titleFontSize": 32.4071752,
+            "bodyFontSize": 25.143498,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:59:56.983Z"
+  "updatedAt": "2026-12-09T16:00:00.312Z"
 }
