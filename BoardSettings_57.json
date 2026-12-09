@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796831530668,
+      "updatedAt": 1796831535647,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "CrAsHeR",
-            "textValue": "You have to restart your VR (skip your one turn)",
+            "titleValue": "Boring Lobby",
+            "textValue": "Nothing happens here (do nothing)",
             "textSizing": "auto",
             "titleFontSize": 32.344511999999995,
             "bodyFontSize": 25.09488,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:52:10.301Z"
+  "updatedAt": "2026-12-09T15:52:15.255Z"
 }
