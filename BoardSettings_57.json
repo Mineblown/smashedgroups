@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796831272206,
+      "updatedAt": 1796831341565,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150.96153846153845,
-          "spawnHeight": 150.9615384615385,
+          "spawnWidth": 299.1978993168206,
+          "spawnHeight": 100.65140829025813,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Bad Trolls",
-            "textValue": "Roll how many times you got called a Hurensohn (drink)",
+            "titleValue": "Willkommen auf Kartoffelbeet",
+            "textValue": "Prost drink 1",
             "textSizing": "auto",
-            "titleFontSize": 32.39634615384616,
-            "bodyFontSize": 25.135096153846163,
+            "titleFontSize": 21.599792219089395,
+            "bodyFontSize": 16.75845948032798,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#400080",
+              "surface": "#ff80c0",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150.96153846153845,
-            "height": 150.9615384615385
+            "width": 299.1978993168206,
+            "height": 100.65140829025813
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:47:51.887Z"
+  "updatedAt": "2026-12-09T15:49:01.273Z"
 }
