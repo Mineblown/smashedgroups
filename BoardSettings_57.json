@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833166456,
+      "updatedAt": 1796833168786,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Good Movie",
-            "textValue": "Roll how many times you got called a Hurensohn (drink)",
+            "textValue": "Damn you are enjoying the Movie fr (do Nothing)",
             "textSizing": "auto",
             "titleFontSize": 32.4071752,
             "bodyFontSize": 25.143498,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:19:26.159Z"
+  "updatedAt": "2026-12-09T16:19:28.427Z"
 }
