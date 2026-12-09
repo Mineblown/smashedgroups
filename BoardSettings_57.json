@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833126083,
+      "updatedAt": 1796833143438,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Bad Trolls",
+            "titleValue": "Good Movie",
             "textValue": "Roll how many times you got called a Hurensohn (drink)",
             "textSizing": "auto",
             "titleFontSize": 32.4071752,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:18:45.750Z"
+  "updatedAt": "2026-12-09T16:19:03.118Z"
 }
