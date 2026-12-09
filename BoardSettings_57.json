@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833649695,
+      "updatedAt": 1796833653259,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Shitty!\n Red or Black?",
+            "titleValue": "Shitty! Red or Black?",
             "textValue": "\nOdd: drink\nEven: give out",
             "textSizing": "auto",
             "titleFontSize": 32.4173687,
@@ -847,7 +847,7 @@
             "bodyLinethrough": false,
             "bodyLineHeight": 1.06,
             "bodyCharSpacing": 0,
-            "showNumber": false,
+            "showNumber": true,
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:27:29.449Z"
+  "updatedAt": "2026-12-09T16:27:32.935Z"
 }
