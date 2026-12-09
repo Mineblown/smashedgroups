@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796846906254,
+      "updatedAt": 1796846909237,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150.898,
-          "spawnHeight": 150.898,
+          "spawnWidth": 150.784,
+          "spawnHeight": 150.784,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "You've tripped",
-            "textValue": "2-6 bad \n(follow the arrow)\n1 very bad\n(go back 15)",
+            "titleValue": "-",
+            "textValue": "-",
             "textSizing": "auto",
-            "titleFontSize": 32.3704786,
-            "bodyFontSize": 25.115026500000003,
+            "titleFontSize": 32.3582464,
+            "bodyFontSize": 25.105535999999997,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff0000",
+              "surface": "#ff379b",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150.898,
-            "height": 150.898
+            "width": 150.784,
+            "height": 150.784
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T20:08:27.957Z"
+  "updatedAt": "2026-12-09T20:08:30.919Z"
 }
