@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796844353681,
+      "updatedAt": 1796844423650,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,7 +630,7 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 157.194,
+          "spawnWidth": 152.9975,
           "spawnHeight": 150.898,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Portal",
-            "textValue": "to Kartoffelbeet",
+            "textValue": "to Drinking Night",
             "textSizing": "auto",
             "titleFontSize": 32.3827108,
             "bodyFontSize": 25.124517,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#008000",
+              "surface": "#8080ff",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,7 +862,7 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 157.194,
+            "width": 152.9975,
             "height": 150.898
           },
           "number": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T19:25:53.389Z"
+  "updatedAt": "2026-12-09T19:27:03.383Z"
 }
