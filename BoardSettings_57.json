@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796850199806,
+      "updatedAt": 1796850205204,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "You've tripped",
-            "textValue": "follow the arrow and drink 3",
+            "textValue": "go\n1-5 down\n6 up",
             "textSizing": "auto",
             "titleFontSize": 32.394943,
             "bodyFontSize": 25.134007500000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T21:03:21.502Z"
+  "updatedAt": "2026-12-09T21:03:26.900Z"
 }
