@@ -92,7 +92,8 @@
       2,
       4,
       10,
-      14
+      14,
+      19
     ],
     "activeBoards": [
       {
@@ -114,6 +115,11 @@
         "id": 14,
         "name": "Pink Bitch (WIP)",
         "image": "Board_14.png"
+      },
+      {
+        "id": 19,
+        "name": "Pink Bitch 2.0",
+        "image": "Board_19.png"
       }
     ]
   },
