@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796831389710,
+      "updatedAt": 1796831392924,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150.72,
-          "spawnHeight": 150.72,
+          "spawnWidth": 150.96153846153845,
+          "spawnHeight": 150.9615384615385,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -833,8 +833,8 @@
             "titleValue": "-",
             "textValue": "Group shot to get started",
             "textSizing": "auto",
-            "titleFontSize": 32.344511999999995,
-            "bodyFontSize": 25.09488,
+            "titleFontSize": 32.39634615384616,
+            "bodyFontSize": 25.135096153846163,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150.72,
-            "height": 150.72
+            "width": 150.96153846153845,
+            "height": 150.9615384615385
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:49:49.322Z"
+  "updatedAt": "2026-12-09T15:49:52.625Z"
 }
