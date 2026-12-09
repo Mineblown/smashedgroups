@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796835817698,
+      "updatedAt": 1796835825302,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 184.79566566163038,
-          "spawnHeight": 148.7246136730533,
+          "spawnWidth": 296.4611,
+          "spawnHeight": 102.1884,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Worldhopping",
-            "textValue": "Go through every World from bottom to top (2 rolles till you are back)",
+            "titleValue": "Portal back",
+            "textValue": "Go back to your last hop (drink 3)",
             "textSizing": "auto",
-            "titleFontSize": 31.916302094237235,
-            "bodyFontSize": 24.762648176563374,
+            "titleFontSize": 21.92963064,
+            "bodyFontSize": 17.0143686,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#400080",
+              "surface": "#0000ff",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 184.79566566163038,
-            "height": 148.7246136730533
+            "width": 296.4611,
+            "height": 102.1884
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T17:03:37.336Z"
+  "updatedAt": "2026-12-09T17:03:45.024Z"
 }
