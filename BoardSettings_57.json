@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796828206873,
+      "updatedAt": 1796828211167,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -201,7 +201,7 @@
             "underline": false,
             "linethrough": false,
             "nextNumber": 1,
-            "gradientEnabled": false,
+            "gradientEnabled": true,
             "gradientColor": "#ec4899",
             "gradientAngle": 0,
             "linePattern": "solid",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T14:56:46.479Z"
+  "updatedAt": "2026-12-09T14:56:50.821Z"
 }
