@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833824251,
+      "updatedAt": 1796833825864,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Shitty!",
-            "textValue": "Nothing happens here (do nothing)",
+            "textValue": "Multiplier 8\nSuit\nPick 3# if you rolll give out if not drink\nPick only one for rainbow",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:30:23.970Z"
+  "updatedAt": "2026-12-09T16:30:25.452Z"
 }
