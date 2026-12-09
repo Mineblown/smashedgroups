@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796843581111,
+      "updatedAt": 1796843584073,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -631,7 +631,7 @@
         "quickPresetDefaults": {
           "shape": "roundedRect",
           "spawnWidth": 161.51318633808899,
-          "spawnHeight": 150.841,
+          "spawnHeight": 146.5696385767792,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -833,8 +833,8 @@
             "titleValue": "Give/Drink",
             "textValue": "1-3 GIve the #\n4-6 Drink the #",
             "textSizing": "auto",
-            "titleFontSize": 32.3704786,
-            "bodyFontSize": 25.115026500000003,
+            "titleFontSize": 31.453844438576812,
+            "bodyFontSize": 24.403844823033737,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -863,7 +863,7 @@
             "surfaceOpacity": 1,
             "styleLinkId": "",
             "width": 161.51318633808899,
-            "height": 150.841
+            "height": 146.5696385767792
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T19:13:00.813Z"
+  "updatedAt": "2026-12-09T19:13:03.770Z"
 }
