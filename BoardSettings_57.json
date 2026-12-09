@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833103287,
+      "updatedAt": 1796833126083,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 298.83759999999995,
-          "spawnHeight": 101.5467,
+          "spawnWidth": 151.012,
+          "spawnHeight": 151.012,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "START",
-            "textValue": "Group shot to get started",
+            "titleValue": "Bad Trolls",
+            "textValue": "Roll how many times you got called a Hurensohn (drink)",
             "textSizing": "auto",
-            "titleFontSize": 21.79192182,
-            "bodyFontSize": 16.907525550000003,
+            "titleFontSize": 32.4071752,
+            "bodyFontSize": 25.143498,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#0000ff",
+              "surface": "#400080",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 298.83759999999995,
-            "height": 101.5467
+            "width": 151.012,
+            "height": 151.012
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:18:22.914Z"
+  "updatedAt": "2026-12-09T16:18:45.750Z"
 }
