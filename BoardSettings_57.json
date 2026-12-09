@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796834745412,
+      "updatedAt": 1796834771658,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 151.012,
-          "spawnHeight": 151.012,
+          "spawnWidth": 150.784,
+          "spawnHeight": 150.784,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Spin the Wheel!",
-            "textValue": "Roll 3 times\n1-2 give  2\n3-5 drink 2\n6 give/drink 2",
+            "titleValue": "Shitty!",
+            "textValue": "Suit\n(Pick 3#\nif you roll one give if not drink)\n",
             "textSizing": "auto",
-            "titleFontSize": 32.4071752,
-            "bodyFontSize": 25.143498,
+            "titleFontSize": 32.3582464,
+            "bodyFontSize": 25.105535999999997,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 151.012,
-            "height": 151.012
+            "width": 150.784,
+            "height": 150.784
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:45:45.027Z"
+  "updatedAt": "2026-12-09T16:46:11.325Z"
 }
