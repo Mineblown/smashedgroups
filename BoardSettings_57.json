@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796828972541,
+      "updatedAt": 1796828974750,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -987,7 +987,7 @@
         "grid": {
           "size": 8,
           "snapObjectsTogether": true,
-          "opacity": 20,
+          "opacity": 5,
           "guideOpacity": 100
         },
         "panelLayout": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:09:32.140Z"
+  "updatedAt": "2026-12-09T15:09:34.315Z"
 }
