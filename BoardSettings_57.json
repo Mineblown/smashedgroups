@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833496618,
+      "updatedAt": 1796833499646,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Shitty!\nMulti 2\n Red or Black?",
+            "titleValue": "Shitty!\n Red or Black?",
             "textValue": "\nOdd: drink\nEven: give out",
             "textSizing": "auto",
             "titleFontSize": 32.4173687,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:24:56.232Z"
+  "updatedAt": "2026-12-09T16:24:59.237Z"
 }
