@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796835751089,
+      "updatedAt": 1796835755160,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,7 +630,7 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150.784,
+          "spawnWidth": 197.09425897103299,
           "spawnHeight": 150.784,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
@@ -862,7 +862,7 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150.784,
+            "width": 197.09425897103299,
             "height": 150.784
           },
           "number": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T17:02:30.738Z"
+  "updatedAt": "2026-12-09T17:02:34.787Z"
 }
