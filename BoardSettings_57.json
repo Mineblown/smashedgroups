@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796845226669,
+      "updatedAt": 1796845228945,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Tung Tung Tung",
+            "titleValue": "Tung Tung ...",
             "textValue": "How many Tungs? Odd: 3\nEven: 9",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T19:40:26.503Z"
+  "updatedAt": "2026-12-09T19:40:28.706Z"
 }
