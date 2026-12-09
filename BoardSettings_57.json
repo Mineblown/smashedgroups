@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796847831840,
+      "updatedAt": 1796847869940,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "ACE!",
-            "textValue": "Drinks x5 till next turn",
+            "titleValue": "naughty one",
+            "textValue": "-",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T20:23:53.553Z"
+  "updatedAt": "2026-12-09T20:24:31.644Z"
 }
