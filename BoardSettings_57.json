@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796848728708,
+      "updatedAt": 1796848942184,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 159.6356469952442,
-          "spawnHeight": 150.841,
+          "spawnWidth": 150.898,
+          "spawnHeight": 150.898,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "No Sex",
-            "textValue": "Drink for every \"wholesome\" \navatar in\nthe lobby",
+            "titleValue": "Where where I?",
+            "textValue": "Next 2 rolles go backwards",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff379b",
+              "surface": "#ff8040",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 159.6356469952442,
-            "height": 150.841
+            "width": 150.898,
+            "height": 150.898
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T20:38:50.460Z"
+  "updatedAt": "2026-12-09T20:42:23.912Z"
 }
