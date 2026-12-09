@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796846826243,
+      "updatedAt": 1796846828720,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "DOOM!!!",
-            "textValue": "Drink for ever Drink given and 2x for your drinks",
+            "textValue": "Drink for ever Drink given and 2x for your drink",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T20:07:07.979Z"
+  "updatedAt": "2026-12-09T20:07:10.581Z"
 }
