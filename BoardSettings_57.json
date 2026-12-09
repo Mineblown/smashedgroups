@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796828027440,
+      "updatedAt": 1796828030704,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -943,7 +943,7 @@
           }
         },
         "connectorSettings": {
-          "snap": true,
+          "snap": false,
           "follow": true
         },
         "grid": {
@@ -984,5 +984,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T14:53:47.044Z"
+  "updatedAt": "2026-12-09T14:53:50.285Z"
 }
