@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796841007837,
+      "updatedAt": 1796841016781,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150.784,
-          "spawnHeight": 150.784,
+          "spawnWidth": 159.61687336792053,
+          "spawnHeight": 150.841,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Double Shots",
-            "textValue": "Roll and give 2x",
+            "titleValue": "Portal",
+            "textValue": "to Kartoffelbeet",
             "textSizing": "auto",
-            "titleFontSize": 32.3582464,
-            "bodyFontSize": 25.105535999999997,
+            "titleFontSize": 32.3704786,
+            "bodyFontSize": 25.115026500000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150.784,
-            "height": 150.784
+            "width": 159.61687336792053,
+            "height": 150.841
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T18:30:07.686Z"
+  "updatedAt": "2026-12-09T18:30:16.463Z"
 }
