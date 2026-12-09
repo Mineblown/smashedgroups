@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796841752624,
+      "updatedAt": 1796841796664,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150.784,
-          "spawnHeight": 150.784,
+          "spawnWidth": 151.28208992650252,
+          "spawnHeight": 150.841,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Lucky you",
-            "textValue": "move back 2",
+            "titleValue": "Portal",
+            "textValue": "to Drinking Night",
             "textSizing": "auto",
-            "titleFontSize": 32.3582464,
-            "bodyFontSize": 25.105535999999997,
+            "titleFontSize": 32.358246400000006,
+            "bodyFontSize": 25.105536000000004,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150.784,
-            "height": 150.784
+            "width": 151.28208992650252,
+            "height": 150.841
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T18:42:32.390Z"
+  "updatedAt": "2026-12-09T18:43:16.369Z"
 }
