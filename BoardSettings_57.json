@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833034214,
+      "updatedAt": 1796833036782,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,10 +831,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Willkommen auf Kartoffelbeet",
-            "textValue": "Prost! (Drink 1)",
+            "textValue": "Prost! (drink 1)",
             "textSizing": "auto",
-            "titleFontSize": 21.6841497,
-            "bodyFontSize": 16.82390925,
+            "titleFontSize": 21.761985120000002,
+            "bodyFontSize": 16.884298800000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:17:13.961Z"
+  "updatedAt": "2026-12-09T16:17:16.449Z"
 }
