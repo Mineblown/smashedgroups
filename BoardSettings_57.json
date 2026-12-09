@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796828493455,
+      "updatedAt": 1796828497085,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -530,7 +530,7 @@
             "spawnScaleY": 1.4998101911154238,
             "fontFamily": "Anton",
             "fontSize": 17,
-            "lineHeight": 0.85,
+            "lineHeight": 1,
             "charSpacing": 0,
             "fontWeight": "bold",
             "fontStyle": "italic",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:01:33.492Z"
+  "updatedAt": "2026-12-09T15:01:36.816Z"
 }
