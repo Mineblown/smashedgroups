@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796836070590,
+      "updatedAt": 1796836075295,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Portal",
-            "textValue": "-",
+            "textValue": "to Kartoffelbeet",
             "textSizing": "auto",
             "titleFontSize": 32.358246400000006,
             "bodyFontSize": 25.105536000000004,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T17:07:50.263Z"
+  "updatedAt": "2026-12-09T17:07:55.048Z"
 }
