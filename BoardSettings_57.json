@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833634718,
+      "updatedAt": 1796833649695,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 151.012,
-          "spawnHeight": 151.012,
+          "spawnWidth": 151.05949999999999,
+          "spawnHeight": 151.05949999999999,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Shitty!",
-            "textValue": "Multiplier 6\nBackshot or Creampie\n1-2/5-6 drink\n3-4 give",
+            "titleValue": "Shitty!\n Red or Black?",
+            "textValue": "\nOdd: drink\nEven: give out",
             "textSizing": "auto",
-            "titleFontSize": 32.4071752,
-            "bodyFontSize": 25.143498,
+            "titleFontSize": 32.4173687,
+            "bodyFontSize": 25.151406749999996,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 151.012,
-            "height": 151.012
+            "width": 151.05949999999999,
+            "height": 151.05949999999999
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:27:14.339Z"
+  "updatedAt": "2026-12-09T16:27:29.449Z"
 }
