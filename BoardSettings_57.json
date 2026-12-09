@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796833725683,
+      "updatedAt": 1796833760142,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,11 +630,11 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 151.05949999999999,
-          "spawnHeight": 151.05949999999999,
+          "spawnWidth": 150.784,
+          "spawnHeight": 150.784,
           "colorMode": "tools",
-          "badgePosition": "topLeft",
-          "badgeShape": "none"
+          "badgePosition": "bottomRight",
+          "badgeShape": "circle"
         },
         "quickPresetTemplates": {
           "numberText": {
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Shitty! Red or Black?",
-            "textValue": "Multiplier 2\nOdd: drink\nEven: give out",
+            "titleValue": "Boring Lobby",
+            "textValue": "Nothing happens here (do nothing)",
             "textSizing": "auto",
-            "titleFontSize": 32.4173687,
-            "bodyFontSize": 25.151406749999996,
+            "titleFontSize": 32.344511999999995,
+            "bodyFontSize": 25.09488,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -848,8 +848,8 @@
             "bodyLineHeight": 1.06,
             "bodyCharSpacing": 0,
             "showNumber": false,
-            "badgePosition": "topLeft",
-            "badgeShape": "none",
+            "badgePosition": "bottomRight",
+            "badgeShape": "circle",
             "styleOverrides": {
               "surface": "#400080",
               "border": "#000000",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 151.05949999999999,
-            "height": 151.05949999999999
+            "width": 150.784,
+            "height": 150.784
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:28:45.299Z"
+  "updatedAt": "2026-12-09T16:29:19.830Z"
 }
