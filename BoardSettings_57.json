@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796831518662,
+      "updatedAt": 1796831528003,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -529,7 +529,7 @@
             "spawnScaleX": 0.3970866812593114,
             "spawnScaleY": 0.5707337827797462,
             "fontFamily": "Poppins",
-            "fontSize": 19,
+            "fontSize": 18,
             "lineHeight": 1,
             "charSpacing": 1,
             "fontWeight": "bold",
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Boring Lobby",
-            "textValue": "-",
+            "textValue": "Nothing happens here (do nothing)",
             "textSizing": "auto",
             "titleFontSize": 32.344511999999995,
             "bodyFontSize": 25.09488,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T15:51:58.537Z"
+  "updatedAt": "2026-12-09T15:52:07.666Z"
 }
