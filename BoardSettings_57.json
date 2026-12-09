@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796846407519,
+      "updatedAt": 1796846411283,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Uploaded",
-            "textValue": "Drink for every Avatar you uploaded",
+            "textValue": "Drink for every Avatar you uploaded\n(Max 30)",
             "textSizing": "auto",
             "titleFontSize": 32.3582464,
             "bodyFontSize": 25.105535999999997,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T20:00:09.334Z"
+  "updatedAt": "2026-12-09T20:00:13.145Z"
 }
