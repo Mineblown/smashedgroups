@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796849453232,
+      "updatedAt": 1796849456435,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Blackout!",
-            "textValue": "Bestel can make it to Beerpong (Skip 2 turns)",
+            "textValue": "Bestel can make it to Beerpong\n(Skip 2 turns)",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T20:50:54.906Z"
+  "updatedAt": "2026-12-09T20:50:58.117Z"
 }
