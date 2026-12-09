@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796836335937,
+      "updatedAt": 1796836340938,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -462,7 +462,7 @@
           "line": {
             "fill": "#8b5cf6",
             "stroke": "#0000ff",
-            "strokeWidth": 12,
+            "strokeWidth": 8,
             "opacity": 1,
             "fillOpacity": 1,
             "strokeGradientEnabled": false,
@@ -490,7 +490,7 @@
           "arrow": {
             "fill": "#8b5cf6",
             "stroke": "#0000ff",
-            "strokeWidth": 12,
+            "strokeWidth": 8,
             "opacity": 1,
             "fillOpacity": 1,
             "strokeGradientEnabled": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T17:12:15.622Z"
+  "updatedAt": "2026-12-09T17:12:20.592Z"
 }
