@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796832441314,
+      "updatedAt": 1796832444902,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Ssshhhh!",
-            "textValue": "You have to restart your VR\n(skip your turn)",
+            "textValue": "Your Partner fell asleep drink for him\n(2x shots given)",
             "textSizing": "auto",
             "titleFontSize": 32.358246400000006,
             "bodyFontSize": 25.105536000000004,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:07:21.059Z"
+  "updatedAt": "2026-12-09T16:07:24.663Z"
 }
