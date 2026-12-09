@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796832529366,
+      "updatedAt": 1796832538673,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Good Boy!",
-            "textValue": "Roll how many shots you swollowed (Roll)",
+            "titleValue": "Ssshhhh!",
+            "textValue": "Your Partner fell asleep drink for him\n(2x shots given)",
             "textSizing": "auto",
             "titleFontSize": 32.358246400000006,
             "bodyFontSize": 25.105536000000004,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:08:49.000Z"
+  "updatedAt": "2026-12-09T16:08:58.352Z"
 }
