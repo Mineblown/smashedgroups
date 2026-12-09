@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796834632894,
+      "updatedAt": 1796834639035,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150.00000000000003,
-          "spawnHeight": 150,
+          "spawnWidth": 1508,
+          "spawnHeight": 1507.9999999999993,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -833,8 +833,8 @@
             "titleValue": "Beerpong!",
             "textValue": "Can you beat Bestelmeyer?\n1-4 drink 6\n5-6 give 6",
             "textSizing": "auto",
-            "titleFontSize": 32.19,
-            "bodyFontSize": 24.975,
+            "titleFontSize": 50,
+            "bodyFontSize": 44,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150.00000000000003,
-            "height": 150
+            "width": 1508,
+            "height": 1507.9999999999993
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:43:52.514Z"
+  "updatedAt": "2026-12-09T16:43:58.676Z"
 }
