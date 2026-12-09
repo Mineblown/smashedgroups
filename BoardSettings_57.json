@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796843416094,
+      "updatedAt": 1796843418783,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150,
-          "spawnHeight": 150,
+          "spawnWidth": 157.11893988563656,
+          "spawnHeight": 157.11893988563654,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -833,8 +833,8 @@
             "titleValue": "Portal",
             "textValue": "to Kartoffelbeet",
             "textSizing": "auto",
-            "titleFontSize": 32.19,
-            "bodyFontSize": 24.975,
+            "titleFontSize": 33.717724499457596,
+            "bodyFontSize": 26.160303490958484,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150,
-            "height": 150
+            "width": 157.11893988563656,
+            "height": 157.11893988563654
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T19:10:15.847Z"
+  "updatedAt": "2026-12-09T19:10:18.568Z"
 }
