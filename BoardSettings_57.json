@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796835587038,
+      "updatedAt": 1796835606768,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Start",
-            "textValue": "",
+            "textValue": "The Groupe drinks 1",
             "textSizing": "auto",
             "titleFontSize": 32.358246400000006,
             "bodyFontSize": 25.105536000000004,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:59:46.754Z"
+  "updatedAt": "2026-12-09T17:00:06.549Z"
 }
