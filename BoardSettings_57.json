@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1796844339876,
+      "updatedAt": 1796844344468,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 162.60080000000002,
-          "spawnHeight": 152.646,
+          "spawnWidth": 295.656,
+          "spawnHeight": 101.7513,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Portal",
-            "textValue": "to Kartoffelbeet",
+            "titleValue": "Willkommen auf Kartoffelbeet",
+            "textValue": "Prost! (drink 1)",
             "textSizing": "auto",
-            "titleFontSize": 32.757831599999996,
-            "bodyFontSize": 25.415559,
+            "titleFontSize": 21.83582898,
+            "bodyFontSize": 16.94159145,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 162.60080000000002,
-            "height": 152.646
+            "width": 295.656,
+            "height": 101.7513
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T19:25:39.593Z"
+  "updatedAt": "2026-12-09T19:25:44.171Z"
 }
