@@ -371,10 +371,6 @@
       "name": "Sprinks N' Drinks"
     },
     {
-      "id": 179,
-      "name": "Gxy for Decay"
-    },
-    {
       "id": 1,
       "name": "Clean up Crew"
     },
@@ -393,6 +389,10 @@
     {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
+    },
+    {
+      "id": 179,
+      "name": "CXMBAR"
     }
   ],
   "Dukeslice": [
@@ -1245,10 +1245,6 @@
       "name": "Spyco's Doofus Squad"
     },
     {
-      "id": 179,
-      "name": "Gxy for Decay"
-    },
-    {
       "id": 75,
       "name": "Zero Sobriety"
     },
@@ -1259,6 +1255,10 @@
     {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
+    },
+    {
+      "id": 179,
+      "name": "CXMBAR"
     }
   ],
   "The OG TopRamen": [
@@ -1295,12 +1295,12 @@
       "name": "<b><color=#981DF5>ZENTAKA</color> <color=#ebeb04>CYBERNETICS</color>"
     },
     {
-      "id": 179,
-      "name": "Gxy for Decay"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
+    },
+    {
+      "id": 179,
+      "name": "CXMBAR"
     }
   ],
   "BurntUrSandwich": [
@@ -1831,10 +1831,6 @@
       "name": "Sprinks N' Drinks"
     },
     {
-      "id": 179,
-      "name": "Gxy for Decay"
-    },
-    {
       "id": 224,
       "name": "Don’t Think Just DRINK"
     },
@@ -1845,6 +1841,10 @@
     {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
+    },
+    {
+      "id": 179,
+      "name": "CXMBAR"
     }
   ],
   "TidSprinkls": [
@@ -2022,7 +2022,7 @@
     },
     {
       "id": 179,
-      "name": "Gxy for Decay"
+      "name": "CXMBAR"
     }
   ],
   "MidnightDeebs": [
@@ -2071,10 +2071,6 @@
     {
       "id": 164,
       "name": "ZODIAC COMMUNITY"
-    },
-    {
-      "id": 179,
-      "name": "Gxy for Decay"
     },
     {
       "id": 13,
@@ -2601,60 +2597,24 @@
       "name": "Zero Sobriety"
     }
   ],
-  "Mega_Anonymoose": [
-    {
-      "id": 179,
-      "name": "Gxy for Decay"
-    }
-  ],
   "ʚSproutSchulzɞ": [
-    {
-      "id": 179,
-      "name": "Gxy for Decay"
-    },
     {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
-    }
-  ],
-  "ʚSproutsieɞ": [
+    },
     {
       "id": 179,
-      "name": "Gxy for Decay"
-    }
-  ],
-  "EpsiAI": [
-    {
-      "id": 179,
-      "name": "Gxy for Decay"
-    }
-  ],
-  "Komɪ": [
-    {
-      "id": 179,
-      "name": "Gxy for Decay"
-    }
-  ],
-  "Cʜᴀʀᴍʏ": [
-    {
-      "id": 179,
-      "name": "Gxy for Decay"
-    }
-  ],
-  "°ʚStrawberryɞ°": [
-    {
-      "id": 179,
-      "name": "Gxy for Decay"
+      "name": "CXMBAR"
     }
   ],
   "Esmeräy": [
     {
-      "id": 179,
-      "name": "Gxy for Decay"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
+    },
+    {
+      "id": 179,
+      "name": "CXMBAR"
     }
   ],
   "pocketasian": [
@@ -2905,6 +2865,30 @@
     {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
+    }
+  ],
+  "EpsiFrost": [
+    {
+      "id": 179,
+      "name": "CXMBAR"
+    }
+  ],
+  "Cʜᴀʀᴍʏ": [
+    {
+      "id": 179,
+      "name": "CXMBAR"
+    }
+  ],
+  "KraziiKitty": [
+    {
+      "id": 179,
+      "name": "CXMBAR"
+    }
+  ],
+  "Epipie": [
+    {
+      "id": 179,
+      "name": "CXMBAR"
     }
   ]
 }
