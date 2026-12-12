@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797073508500,
+      "updatedAt": 1797073511553,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 295.3262,
-          "spawnHeight": 102.47670000000001,
+          "spawnWidth": 296.4611,
+          "spawnHeight": 102.1884,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -833,8 +833,8 @@
             "titleValue": "Portal back",
             "textValue": "Go back to your last hop (drink 3)",
             "textSizing": "auto",
-            "titleFontSize": 21.92963064,
-            "bodyFontSize": 17.0143686,
+            "titleFontSize": 21.863769899999998,
+            "bodyFontSize": 16.96326975,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 295.3262,
-            "height": 102.47670000000001
+            "width": 296.4611,
+            "height": 102.1884
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T11:05:08.987Z"
+  "updatedAt": "2026-12-12T11:05:12.035Z"
 }
