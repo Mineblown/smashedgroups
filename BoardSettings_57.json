@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797077682834,
+      "updatedAt": 1797077684797,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Good Movie",
-            "textValue": "Damn you are enjoying the Movie fr (do nothing)",
+            "titleValue": "Francis is watching!",
+            "textValue": "Shake it for him (drink 2 for every butt in the lobby)",
             "textSizing": "auto",
             "titleFontSize": 32.4275622,
             "bodyFontSize": 25.1593155,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:14:43.417Z"
+  "updatedAt": "2026-12-12T12:14:45.306Z"
 }
