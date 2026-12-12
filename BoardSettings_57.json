@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797074872857,
+      "updatedAt": 1797074876940,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,11 +630,11 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 151.1545,
-          "spawnHeight": 151.1545,
+          "spawnWidth": 151.05949999999999,
+          "spawnHeight": 151.05949999999999,
           "colorMode": "tools",
-          "badgePosition": "topLeft",
-          "badgeShape": "none"
+          "badgePosition": "bottomRight",
+          "badgeShape": "circle"
         },
         "quickPresetTemplates": {
           "numberText": {
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Shitty!\nRed or Black?",
-            "textValue": "Odd: drink\nEven: give",
+            "titleValue": "Shitty!",
+            "textValue": "Backshot or Creampie\n1-2/5-6 drink\n3-4 give",
             "textSizing": "auto",
-            "titleFontSize": 32.4377557,
-            "bodyFontSize": 25.16722425,
+            "titleFontSize": 32.4173687,
+            "bodyFontSize": 25.151406749999996,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -848,8 +848,8 @@
             "bodyLineHeight": 1.06,
             "bodyCharSpacing": 0,
             "showNumber": false,
-            "badgePosition": "topLeft",
-            "badgeShape": "none",
+            "badgePosition": "bottomRight",
+            "badgeShape": "circle",
             "styleOverrides": {
               "surface": "#400080",
               "border": "#000000",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 151.1545,
-            "height": 151.1545
+            "width": 151.05949999999999,
+            "height": 151.05949999999999
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T11:27:53.376Z"
+  "updatedAt": "2026-12-12T11:27:57.451Z"
 }
