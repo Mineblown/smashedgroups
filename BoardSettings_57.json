@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797077734131,
+      "updatedAt": 1797077736661,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Good Boy!",
-            "textValue": "Roll how many shots you swallowed\n(roll)",
+            "textValue": "Roll how many shots you swallowed\n(Roll)",
             "textSizing": "auto",
             "titleFontSize": 32.394943,
             "bodyFontSize": 25.134007500000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:15:34.678Z"
+  "updatedAt": "2026-12-12T12:15:37.194Z"
 }
