@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797078974919,
+      "updatedAt": 1797079031766,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Buddyshot!",
-            "textValue": "Drink 1 with 1",
+            "textValue": "Buddyshot!",
             "textSizing": "auto",
             "titleFontSize": 32.211459999999995,
             "bodyFontSize": 24.99165,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:36:15.488Z"
+  "updatedAt": "2026-12-12T12:37:12.317Z"
 }
