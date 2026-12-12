@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797087849578,
+      "updatedAt": 1797087857109,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,7 +630,7 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 175.8654,
+          "spawnWidth": 150.841,
           "spawnHeight": 150.841,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "The Shadowrealm",
-            "textValue": "Send one player to a World",
+            "titleValue": "Roll the dice",
+            "textValue": "Give 6x\nDrink 4x",
             "textSizing": "auto",
-            "titleFontSize": 32.3704786,
-            "bodyFontSize": 25.115026500000003,
+            "titleFontSize": 32.3582464,
+            "bodyFontSize": 25.105535999999997,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#40024f",
+              "surface": "#ff379b",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,7 +862,7 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 175.8654,
+            "width": 150.841,
             "height": 150.841
           },
           "number": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T15:04:10.190Z"
+  "updatedAt": "2026-12-12T15:04:17.738Z"
 }
