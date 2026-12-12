@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797077799296,
+      "updatedAt": 1797077860797,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 295.3262,
-          "spawnHeight": 102.47670000000001,
+          "spawnWidth": 151.1545,
+          "spawnHeight": 151.1545,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Portal back",
-            "textValue": "Go back to your last hop (Drink 3 and roll again)",
+            "titleValue": "Bad Trolls",
+            "textValue": "Roll how many times you got called a Hurensohn (Roll x2 )",
             "textSizing": "auto",
-            "titleFontSize": 21.991499819999998,
-            "bodyFontSize": 17.06237055,
+            "titleFontSize": 32.4377557,
+            "bodyFontSize": 25.16722425,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#0000ff",
+              "surface": "#400080",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 295.3262,
-            "height": 102.47670000000001
+            "width": 151.1545,
+            "height": 151.1545
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:16:39.857Z"
+  "updatedAt": "2026-12-12T12:17:41.379Z"
 }
