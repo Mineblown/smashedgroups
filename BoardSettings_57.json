@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797088146864,
+      "updatedAt": 1797088154489,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Pregame over",
-            "textValue": "Give out 20 and drink 10",
+            "textValue": "Give out 20 drink 10",
             "textSizing": "auto",
             "titleFontSize": 32.394943,
             "bodyFontSize": 25.134007500000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T15:09:07.493Z"
+  "updatedAt": "2026-12-12T15:09:15.125Z"
 }
