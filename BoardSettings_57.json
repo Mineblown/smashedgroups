@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797085630935,
+      "updatedAt": 1797085694051,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Double Shots",
-            "textValue": "Roll and give x2",
+            "titleValue": "Roll the dice",
+            "textValue": "Give x4\nDrink x2",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T14:27:11.555Z"
+  "updatedAt": "2026-12-12T14:28:14.673Z"
 }
