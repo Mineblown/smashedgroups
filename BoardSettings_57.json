@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797077789614,
+      "updatedAt": 1797077799296,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -524,14 +524,14 @@
             "strokeGradientEnabled": false,
             "strokeGradientColor": "#38bdf8",
             "strokeGradientAngle": 0,
-            "spawnWidth": 323.7858,
-            "spawnHeight": 34.374599999999994,
-            "spawnScaleX": 1.17,
-            "spawnScaleY": 1.17,
+            "spawnWidth": 209.7871367225733,
+            "spawnHeight": 36.841683881099364,
+            "spawnScaleX": 0.9736257533968381,
+            "spawnScaleY": 0.9275865408724192,
             "fontFamily": "Poppins",
-            "fontSize": 13,
-            "lineHeight": 1,
-            "charSpacing": 1,
+            "fontSize": 17.06237055,
+            "lineHeight": 1.06,
+            "charSpacing": 0,
             "fontWeight": "bold",
             "fontStyle": "normal",
             "underline": false,
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Portal back",
-            "textValue": "Go back to your last hop (drink 3 and roll again)",
+            "textValue": "Go back to your last hop (Drink 3 and roll again)",
             "textSizing": "auto",
             "titleFontSize": 21.991499819999998,
             "bodyFontSize": 17.06237055,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:16:30.133Z"
+  "updatedAt": "2026-12-12T12:16:39.857Z"
 }
