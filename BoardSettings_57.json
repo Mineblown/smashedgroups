@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797076294337,
+      "updatedAt": 1797076385187,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -524,10 +524,10 @@
             "strokeGradientEnabled": false,
             "strokeGradientColor": "#38bdf8",
             "strokeGradientAngle": 0,
-            "spawnWidth": 146.6934588929028,
-            "spawnHeight": 26.606261291446778,
-            "spawnScaleX": 0.8671876264654931,
-            "spawnScaleY": 0.8671876264654931,
+            "spawnWidth": 323.7858,
+            "spawnHeight": 34.374599999999994,
+            "spawnScaleX": 1.17,
+            "spawnScaleY": 1.17,
             "fontFamily": "Poppins",
             "fontSize": 13,
             "lineHeight": 1,
@@ -831,10 +831,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Drunk Streamer",
-            "textValue": "There's a drunk Streamer in the corner, Cheers with him! (roll)",
+            "textValue": "There's a drunk streamer in the corner, cheers with him! (roll)",
             "textSizing": "auto",
-            "titleFontSize": 32.4173687,
-            "bodyFontSize": 25.151406749999996,
+            "titleFontSize": 32.4275622,
+            "bodyFontSize": 25.1593155,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T11:51:34.845Z"
+  "updatedAt": "2026-12-12T11:53:05.765Z"
 }
