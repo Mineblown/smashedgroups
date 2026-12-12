@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797081682470,
+      "updatedAt": 1797081840474,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Holy Shit!",
-            "textValue": "Someone told a crazy story about how their pet died (Chug 5s)",
+            "titleValue": "DOOM!!!",
+            "textValue": "Drink for every Drink given and 2x for your drinks",
             "textSizing": "auto",
             "titleFontSize": 32.3827108,
             "bodyFontSize": 25.124517,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff379b",
+              "surface": "#000000",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T13:21:23.041Z"
+  "updatedAt": "2026-12-12T13:24:01.105Z"
 }
