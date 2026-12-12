@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797089416539,
+      "updatedAt": 1797089426481,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 151.1545,
-          "spawnHeight": 151.1545,
+          "spawnWidth": 150.898,
+          "spawnHeight": 150.898,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Francis is watching!",
-            "textValue": "Shake it for him (Drink 2 for every butt in the lobby)",
+            "titleValue": "Blackout",
+            "textValue": "Pink Bitch is blackout (Skip 2 turns)",
             "textSizing": "auto",
-            "titleFontSize": 32.4377557,
-            "bodyFontSize": 25.16722425,
+            "titleFontSize": 32.3704786,
+            "bodyFontSize": 25.115026500000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -851,19 +851,19 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#400080",
+              "surface": "#ff379b",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
               "numberFill": "#ffffff",
-              "surfaceOpacity": 0.01
+              "surfaceOpacity": 1
             },
-            "surfaceOpacity": 0.01,
+            "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 151.1545,
-            "height": 151.1545
+            "width": 150.898,
+            "height": 150.898
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T15:30:17.225Z"
+  "updatedAt": "2026-12-12T15:30:27.146Z"
 }
