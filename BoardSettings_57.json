@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797087574661,
+      "updatedAt": 1797087576468,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Shitty Solo",
+            "titleValue": "Busdriver",
             "textValue": "Play one round Shitty\n(Game paused until you are back)",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T14:59:35.305Z"
+  "updatedAt": "2026-12-12T14:59:37.117Z"
 }
