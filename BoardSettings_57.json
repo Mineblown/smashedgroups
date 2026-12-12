@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797080822603,
+      "updatedAt": 1797080827173,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Who is sober?",
+            "titleValue": "Don't drink alone",
             "textValue": "Buddyshot!",
             "textSizing": "auto",
             "titleFontSize": 32.211459999999995,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T13:07:03.162Z"
+  "updatedAt": "2026-12-12T13:07:07.728Z"
 }
