@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797074032584,
+      "updatedAt": 1797074768912,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,11 +630,11 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 150.898,
-          "spawnHeight": 150.898,
+          "spawnWidth": 151.1545,
+          "spawnHeight": 151.1545,
           "colorMode": "tools",
-          "badgePosition": "bottomRight",
-          "badgeShape": "circle"
+          "badgePosition": "topLeft",
+          "badgeShape": "none"
         },
         "quickPresetTemplates": {
           "numberText": {
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "DOOM!!!",
-            "textValue": "Drink for every Drink given and 2x for your drinks",
+            "titleValue": "Shitty! Red or Black?",
+            "textValue": "Odd: drink\nEven: give",
             "textSizing": "auto",
-            "titleFontSize": 32.3827108,
-            "bodyFontSize": 25.124517,
+            "titleFontSize": 32.4377557,
+            "bodyFontSize": 25.16722425,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -848,10 +848,10 @@
             "bodyLineHeight": 1.06,
             "bodyCharSpacing": 0,
             "showNumber": false,
-            "badgePosition": "bottomRight",
-            "badgeShape": "circle",
+            "badgePosition": "topLeft",
+            "badgeShape": "none",
             "styleOverrides": {
-              "surface": "#000000",
+              "surface": "#400080",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 150.898,
-            "height": 150.898
+            "width": 151.1545,
+            "height": 151.1545
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T11:13:53.085Z"
+  "updatedAt": "2026-12-12T11:26:09.458Z"
 }
