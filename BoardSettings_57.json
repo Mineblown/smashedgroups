@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797086560086,
+      "updatedAt": 1797086581824,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,7 +830,7 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Tripple",
+            "titleValue": "Triple",
             "textValue": "Group Waterfall",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T14:42:41.296Z"
+  "updatedAt": "2026-12-12T14:43:02.524Z"
 }
