@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797089464006,
+      "updatedAt": 1797089474032,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -858,9 +858,9 @@
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
               "numberFill": "#ffffff",
-              "surfaceOpacity": 1
+              "surfaceOpacity": 0.01
             },
-            "surfaceOpacity": 1,
+            "surfaceOpacity": 0.01,
             "styleLinkId": "",
             "width": 150.898,
             "height": 150.898
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T15:31:04.638Z"
+  "updatedAt": "2026-12-12T15:31:14.742Z"
 }
