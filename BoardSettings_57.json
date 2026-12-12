@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797100893957,
+      "updatedAt": 1797100907757,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 151.05949999999999,
-          "spawnHeight": 151.05949999999999,
+          "spawnWidth": 154.89319999999998,
+          "spawnHeight": 150.955,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "You've tripped",
-            "textValue": "go\n1-5 down\n6 up",
+            "titleValue": "Blackout!",
+            "textValue": "Bestel can't make it to Beerpong\n(Skip 2 turns)",
             "textSizing": "auto",
-            "titleFontSize": 32.4173687,
-            "bodyFontSize": 25.151406749999996,
+            "titleFontSize": 32.394943,
+            "bodyFontSize": 25.134007500000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff0000",
+              "surface": "#ff379b",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 151.05949999999999,
-            "height": 151.05949999999999
+            "width": 154.89319999999998,
+            "height": 150.955
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T18:41:34.746Z"
+  "updatedAt": "2026-12-12T18:41:48.508Z"
 }
