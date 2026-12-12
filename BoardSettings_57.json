@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797087754642,
+      "updatedAt": 1797087768348,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Trip someone",
-            "textValue": "Roll, drink and send someone back",
+            "textValue": "Roll, drink and send someone back your roll",
             "textSizing": "auto",
             "titleFontSize": 32.3827108,
             "bodyFontSize": 25.124517,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T15:02:35.271Z"
+  "updatedAt": "2026-12-12T15:02:48.971Z"
 }
