@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797086656013,
+      "updatedAt": 1797086768725,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Quad x4",
-            "textValue": "Drinks x4 until next turn",
+            "titleValue": "High Five!",
+            "textValue": "Give and drink 5",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T14:44:17.535Z"
+  "updatedAt": "2026-12-12T14:46:09.398Z"
 }
