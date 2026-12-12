@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797077190459,
+      "updatedAt": 1797077202026,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Bad Trolls",
-            "textValue": "Roll how many times you got called a Hurensohn (Roll x2 )",
+            "textValue": "Roll how many times you got called a Hurensohn (roll x2 )",
             "textSizing": "auto",
             "titleFontSize": 32.4377557,
             "bodyFontSize": 25.16722425,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:06:30.987Z"
+  "updatedAt": "2026-12-12T12:06:42.537Z"
 }
