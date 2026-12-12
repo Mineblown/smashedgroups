@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797074914176,
+      "updatedAt": 1797074924024,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Shitty!\nIn/Outside",
-            "textValue": "Backshot or Creampie\n1-2/5-6 drink\n3-4 give",
+            "titleValue": "Spin the Wheel!",
+            "textValue": "Roll 3 times\n1-2 give  2\n3-5 drink 2\n6 give/drink 2",
             "textSizing": "auto",
-            "titleFontSize": 32.4173687,
-            "bodyFontSize": 25.151406749999996,
+            "titleFontSize": 32.4071752,
+            "bodyFontSize": 25.143498,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T11:28:34.632Z"
+  "updatedAt": "2026-12-12T11:28:44.512Z"
 }
