@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797077545653,
+      "updatedAt": 1797077548284,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 296.4611,
-          "spawnHeight": 102.1884,
+          "spawnWidth": 295.656,
+          "spawnHeight": 101.7513,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Portal back",
-            "textValue": "Go back to your last hop (Drink 3 and roll again)",
+            "titleValue": "\"THE\" Movieworld",
+            "textValue": "Maybe it's getting hot? (drink 2)",
             "textSizing": "auto",
-            "titleFontSize": 21.92963064,
-            "bodyFontSize": 17.0143686,
+            "titleFontSize": 21.761985120000002,
+            "bodyFontSize": 16.884298800000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#0000ff",
+              "surface": "#ff80c0",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 296.4611,
-            "height": 102.1884
+            "width": 295.656,
+            "height": 101.7513
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:12:26.169Z"
+  "updatedAt": "2026-12-12T12:12:28.792Z"
 }
