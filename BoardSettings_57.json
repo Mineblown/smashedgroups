@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797073075106,
+      "updatedAt": 1797073101961,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,7 +630,7 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 163.65630198875965,
+          "spawnWidth": 150.3342,
           "spawnHeight": 150.841,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Everything",
-            "textValue": "Drink 5x\nGive 5x\nGroup Chugs 5",
+            "titleValue": "Ssshhhh!",
+            "textValue": "Your Partner fell asleep drink for him\n(2x shots given)",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff379b",
+              "surface": "#400080",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -862,7 +862,7 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 163.65630198875965,
+            "width": 150.3342,
             "height": 150.841
           },
           "number": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T10:57:55.576Z"
+  "updatedAt": "2026-12-12T10:58:22.429Z"
 }
