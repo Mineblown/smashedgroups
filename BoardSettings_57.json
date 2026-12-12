@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797086647770,
+      "updatedAt": 1797086650700,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Triple",
-            "textValue": "Group Waterfall",
+            "textValue": "Drinks x3 until next turn",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T14:44:08.395Z"
+  "updatedAt": "2026-12-12T14:44:11.342Z"
 }
