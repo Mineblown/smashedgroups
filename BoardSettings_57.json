@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797085411453,
+      "updatedAt": 1797085416492,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "DOOM!!!",
-            "textValue": "UNTIL YOUR NEXT TURN: MATCH EVERY DRINK GIVEN OR TAKEN",
+            "textValue": "Until your next turn, match every drink given or taken",
             "textSizing": "auto",
             "titleFontSize": 32.3827108,
             "bodyFontSize": 25.124517,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T14:23:32.038Z"
+  "updatedAt": "2026-12-12T14:23:37.085Z"
 }
