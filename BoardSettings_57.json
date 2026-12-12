@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797077686793,
+      "updatedAt": 1797077690267,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 151.107,
-          "spawnHeight": 151.107,
+          "spawnWidth": 150.3342,
+          "spawnHeight": 150.841,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Francis is watching!",
-            "textValue": "Shake it for him (drink 2 for every butt in the lobby)",
+            "titleValue": "Ssshhhh!",
+            "textValue": "Your partner fell asleep drink for him\n(drink 2 + 2x shots given)",
             "textSizing": "auto",
-            "titleFontSize": 32.4275622,
-            "bodyFontSize": 25.1593155,
+            "titleFontSize": 32.3704786,
+            "bodyFontSize": 25.115026500000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 151.107,
-            "height": 151.107
+            "width": 150.3342,
+            "height": 150.841
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:14:47.328Z"
+  "updatedAt": "2026-12-12T12:14:50.791Z"
 }
