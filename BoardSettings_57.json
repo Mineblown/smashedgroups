@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797074791544,
+      "updatedAt": 1797074795799,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T11:26:32.030Z"
+  "updatedAt": "2026-12-12T11:26:36.285Z"
 }
