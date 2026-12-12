@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797077535196,
+      "updatedAt": 1797077545653,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Portal back",
-            "textValue": "Go back to your last hop (drink 3 and roll again)",
+            "textValue": "Go back to your last hop (Drink 3 and roll again)",
             "textSizing": "auto",
             "titleFontSize": 21.92963064,
             "bodyFontSize": 17.0143686,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:12:15.699Z"
+  "updatedAt": "2026-12-12T12:12:26.169Z"
 }
