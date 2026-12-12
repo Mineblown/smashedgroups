@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797077711209,
+      "updatedAt": 1797077717626,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -831,7 +831,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Ssshhhh!",
-            "textValue": "Your partner fell asleep drink for him\n(Drink 2 and 2x given)",
+            "textValue": "Your partner fell asleep drink for him\n(Drink 2 and 2x shots given)",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:15:11.737Z"
+  "updatedAt": "2026-12-12T12:15:18.133Z"
 }
