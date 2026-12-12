@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797087282752,
+      "updatedAt": 1797087331316,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,7 +630,7 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 163.2527,
+          "spawnWidth": 150.841,
           "spawnHeight": 150.841,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Dogwalker",
-            "textValue": "Send someone to \"Puppyboy\" he stays by your side",
+            "titleValue": "Vrchat Streamer",
+            "textValue": "Drink 5 if you are more than 50% skin/fur",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -862,7 +862,7 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 163.2527,
+            "width": 150.841,
             "height": 150.841
           },
           "number": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T14:54:43.404Z"
+  "updatedAt": "2026-12-12T14:55:32.022Z"
 }
