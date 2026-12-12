@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797090161343,
+      "updatedAt": 1797090164301,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 187.7382,
-          "spawnHeight": 149.036,
+          "spawnWidth": 193.84391071842302,
+          "spawnHeight": 153.88301942721776,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -833,8 +833,8 @@
             "titleValue": "Worldhopping",
             "textValue": "Go through every world from bottom to top (2 times rolls until you are back)",
             "textSizing": "auto",
-            "titleFontSize": 31.9831256,
-            "bodyFontSize": 24.814494000000003,
+            "titleFontSize": 33.023295969080934,
+            "bodyFontSize": 25.62152273463176,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 187.7382,
-            "height": 149.036
+            "width": 193.84391071842302,
+            "height": 153.88301942721776
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T15:42:41.994Z"
+  "updatedAt": "2026-12-12T15:42:44.966Z"
 }
