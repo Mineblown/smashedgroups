@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797075936511,
+      "updatedAt": 1797076122575,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 151.107,
-          "spawnHeight": 151.107,
+          "spawnWidth": 150.955,
+          "spawnHeight": 150.955,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Francis is watching!",
-            "textValue": "Shake it for him (Drink 2 for every butt in the lobby)",
+            "titleValue": "Good Boy!",
+            "textValue": "Roll how many shots you swallowed\n(roll)",
             "textSizing": "auto",
-            "titleFontSize": 32.4275622,
-            "bodyFontSize": 25.1593155,
+            "titleFontSize": 32.394943,
+            "bodyFontSize": 25.134007500000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -862,8 +862,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 151.107,
-            "height": 151.107
+            "width": 150.955,
+            "height": 150.955
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T11:45:37.039Z"
+  "updatedAt": "2026-12-12T11:48:43.133Z"
 }
