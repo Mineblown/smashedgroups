@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797077228176,
+      "updatedAt": 1797077231899,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -830,8 +830,8 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Very bad start",
-            "textValue": "drink 6 and skip one turn",
+            "titleValue": "Start",
+            "textValue": "the group drinks 1",
             "textSizing": "auto",
             "titleFontSize": 32.3704786,
             "bodyFontSize": 25.115026500000003,
@@ -851,7 +851,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff379b",
+              "surface": "#00ff00",
               "border": "#000000",
               "borderWidth": 4,
               "badge": "#14532d",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:07:08.696Z"
+  "updatedAt": "2026-12-12T12:07:12.415Z"
 }
