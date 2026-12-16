@@ -765,12 +765,12 @@
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
     },
     {
-      "id": 66,
-      "name": "Virtual Vixens"
-    },
-    {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 66,
+      "name": "Virtual Vixens"
     }
   ],
   "Shazik": [
@@ -1021,12 +1021,12 @@
       "name": "<color=#ff0000>RESOLVE</color>"
     },
     {
-      "id": 66,
-      "name": "Virtual Vixens"
-    },
-    {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 66,
+      "name": "Virtual Vixens"
     }
   ],
   "×͜o V 亗": [
@@ -2855,6 +2855,12 @@
       "name": "CXMBAR"
     }
   ],
+  "GeLat0h": [
+    {
+      "id": 3,
+      "name": "Smashed Official"
+    }
+  ],
   "Skyla-style8854": [
     {
       "id": 66,
@@ -2873,28 +2879,22 @@
       "name": "Virtual Vixens"
     }
   ],
-  "sorceresstaco": [
-    {
-      "id": 66,
-      "name": "Virtual Vixens"
-    }
-  ],
   "Blanketeer": [
     {
       "id": 66,
       "name": "Virtual Vixens"
     }
   ],
-  "rattoria": [
+  "Rattoria": [
     {
       "id": 66,
       "name": "Virtual Vixens"
     }
   ],
-  "GeLat0h": [
+  "SorceressTaco": [
     {
-      "id": 3,
-      "name": "Smashed Official"
+      "id": 66,
+      "name": "Virtual Vixens"
     }
   ]
 }
