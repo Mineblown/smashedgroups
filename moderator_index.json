@@ -19,12 +19,12 @@
       "name": "Spyco's Doofus Squad"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "Kalinggo": [
@@ -125,12 +125,12 @@
       "name": "Sprinks N' Drinks"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "TyphoonWes": [
@@ -187,10 +187,6 @@
       "name": "Sprinks N' Drinks"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
     },
@@ -201,6 +197,10 @@
     {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "Neros03": [
@@ -375,10 +375,6 @@
       "name": "Clean up Crew"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
     },
@@ -393,6 +389,10 @@
     {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "Dukeslice": [
@@ -455,10 +455,6 @@
       "name": "Sprinks N' Drinks"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
     },
@@ -469,6 +465,10 @@
     {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "Hibiscus": [
@@ -489,16 +489,16 @@
       "name": "Haven't seen you in a while"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
     },
     {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "Cantina_Cat": [
@@ -581,16 +581,16 @@
       "name": "Haven't seen you in a while"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
     },
     {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "PrimordialAbyss": [
@@ -627,10 +627,6 @@
       "name": "Sprinks N' Drinks"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
     },
@@ -641,6 +637,10 @@
     {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "rozAhai": [
@@ -687,12 +687,12 @@
       "name": "Spyco's Doofus Squad"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "Merry Martian": [
@@ -739,22 +739,18 @@
       "name": "Spyco's Doofus Squad"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "FallZone": [
     {
       "id": 36,
       "name": "<b><color=#981DF5>ZENTAKA</color> <color=#ebeb04>CYBERNETICS</color>"
-    },
-    {
-      "id": 75,
-      "name": "Zero Sobriety"
     },
     {
       "id": 13,
@@ -771,6 +767,10 @@
     {
       "id": 66,
       "name": "Virtual Vixens"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "Shazik": [
@@ -907,10 +907,6 @@
       "name": "Sprinks N' Drinks"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
     },
@@ -921,6 +917,10 @@
     {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "D o c": [
@@ -1133,6 +1133,10 @@
     {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "Ethanmeister": [
@@ -1245,10 +1249,6 @@
       "name": "Spyco's Doofus Squad"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
     },
@@ -1259,6 +1259,10 @@
     {
       "id": 179,
       "name": "CXMBAR"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "The OG TopRamen": [
@@ -1359,16 +1363,16 @@
       "name": "Don’t Think Just DRINK"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
     },
     {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "slayerofmen": [
@@ -1459,16 +1463,16 @@
       "name": "Sloshed"
     },
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
     },
     {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "Little Aqua": [
@@ -1699,10 +1703,6 @@
   ],
   "Ace NanoSpear": [
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
     },
@@ -1713,6 +1713,10 @@
     {
       "id": 3,
       "name": "Smashed Official"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "gametiepe": [
@@ -2383,12 +2387,12 @@
   ],
   "Bobby Shmurdaaa": [
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 13,
       "name": "<color=#ff0000>RESOLVE</color>"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "Tobi A": [
@@ -2447,12 +2451,12 @@
   ],
   "Hurchel": [
     {
-      "id": 75,
-      "name": "Zero Sobriety"
-    },
-    {
       "id": 12,
       "name": "<b><color=purple>Moxxxi - Strip Club / Drinking"
+    },
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ],
   "SC_BLITZKRIEGER": [
@@ -2705,42 +2709,6 @@
       "name": "Bong Water Bandits"
     }
   ],
-  "Komreade": [
-    {
-      "id": 75,
-      "name": "Zero Sobriety"
-    }
-  ],
-  "༒WÈLÐZ༒": [
-    {
-      "id": 75,
-      "name": "Zero Sobriety"
-    }
-  ],
-  "Jaameess": [
-    {
-      "id": 75,
-      "name": "Zero Sobriety"
-    }
-  ],
-  "haazard": [
-    {
-      "id": 75,
-      "name": "Zero Sobriety"
-    }
-  ],
-  "Cathy'": [
-    {
-      "id": 75,
-      "name": "Zero Sobriety"
-    }
-  ],
-  "Blake": [
-    {
-      "id": 75,
-      "name": "Zero Sobriety"
-    }
-  ],
   "༒ TωєякTacø ༒": [
     {
       "id": 13,
@@ -2895,6 +2863,42 @@
     {
       "id": 66,
       "name": "Virtual Vixens"
+    }
+  ],
+  "Komreade": [
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
+    }
+  ],
+  "༒WÈLÐZ༒": [
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
+    }
+  ],
+  "Jaameess": [
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
+    }
+  ],
+  "haazard": [
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
+    }
+  ],
+  "Cathy'": [
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
+    }
+  ],
+  "Ɗα尺C": [
+    {
+      "id": 75,
+      "name": "Zero Sobriety"
     }
   ]
 }
