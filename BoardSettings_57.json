@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797609145994,
+      "updatedAt": 1797609149027,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -716,11 +716,11 @@
           "action": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Switch!!!",
-            "textValue": "with player closest to you",
+            "titleValue": "Drink 10",
+            "textValue": "Move back 1",
             "textSizing": "auto",
-            "titleFontSize": 42.25896761999999,
-            "bodyFontSize": 32.78713005,
+            "titleFontSize": 42.27867472740953,
+            "bodyFontSize": 32.80242004712809,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:52:27.539Z"
+  "updatedAt": "2026-12-18T15:52:30.579Z"
 }
