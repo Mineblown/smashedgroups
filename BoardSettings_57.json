@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797608981752,
+      "updatedAt": 1797608983844,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -716,7 +716,7 @@
           "action": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Roll a dice!!!",
+            "titleValue": "Roll dice!!!",
             "textValue": "Roll a dice!!!\n1-2 move down\n3-6 give 5 ",
             "textSizing": "auto",
             "titleFontSize": 42.25896761999999,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:49:43.318Z"
+  "updatedAt": "2026-12-18T15:49:45.383Z"
 }
