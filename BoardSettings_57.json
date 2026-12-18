@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797609246452,
+      "updatedAt": 1797609260295,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -525,9 +525,9 @@
             "strokeGradientColor": "#38bdf8",
             "strokeGradientAngle": 0,
             "spawnWidth": 173.31440000000003,
-            "spawnHeight": 82.81088,
+            "spawnHeight": 162.351808,
             "spawnScaleX": 0.28,
-            "spawnScaleY": 0.4,
+            "spawnScaleY": 0.38,
             "fontFamily": "Rubik",
             "fontSize": 84,
             "lineHeight": 1.16,
@@ -716,11 +716,11 @@
           "action": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Roll dice!!!",
-            "textValue": "1 move to Pink Bitch\n2-3 Take 10\n4-5 Give 10\n6 Waterfall",
-            "textSizing": "custom",
-            "titleFontSize": 42,
-            "bodyFontSize": 42,
+            "titleValue": "Drink 10",
+            "textValue": "Move back 1",
+            "textSizing": "auto",
+            "titleFontSize": 42.27867472740953,
+            "bodyFontSize": 32.80242004712809,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:54:08.019Z"
+  "updatedAt": "2026-12-18T15:54:21.837Z"
 }
