@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797609275640,
+      "updatedAt": 1797609278696,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -716,7 +716,7 @@
           "action": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
+            "titleValue": "Take 5",
             "textValue": "Take 5\nlast place moves up 3 spaces",
             "textSizing": "auto",
             "titleFontSize": 42.25896761999999,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:54:37.220Z"
+  "updatedAt": "2026-12-18T15:54:40.235Z"
 }
