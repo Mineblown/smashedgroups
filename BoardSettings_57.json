@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797607816578,
+      "updatedAt": 1797607818571,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -525,9 +525,9 @@
             "strokeGradientColor": "#38bdf8",
             "strokeGradientAngle": 0,
             "spawnWidth": 342.7585704910472,
-            "spawnHeight": 85.18915092324418,
+            "spawnHeight": 156.26738362078527,
             "spawnScaleX": 0.4027575052152384,
-            "spawnScaleY": 0.19939338988348557,
+            "spawnScaleY": 0.36575882035079277,
             "fontFamily": "Rubik",
             "fontSize": 84,
             "lineHeight": 1.16,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:30:18.077Z"
+  "updatedAt": "2026-12-18T15:30:20.145Z"
 }
