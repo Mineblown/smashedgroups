@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797609085053,
+      "updatedAt": 1797609086797,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -716,7 +716,7 @@
           "action": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Drink 10",
+            "titleValue": "with player closest to you",
             "textValue": "with player closest to you",
             "textSizing": "auto",
             "titleFontSize": 42.25896761999999,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:51:26.667Z"
+  "updatedAt": "2026-12-18T15:51:28.310Z"
 }
