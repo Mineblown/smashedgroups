@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797607931133,
+      "updatedAt": 1797607933502,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -717,7 +717,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Roll dice!!!",
-            "textValue": "Roll a dice!!!\n1-2 take 3\n3-4 Waterfall\n5-6 move up",
+            "textValue": "\n1-2 take 3\n3-4 Waterfall\n5-6 move up",
             "textSizing": "auto",
             "titleFontSize": 42.25896761999999,
             "bodyFontSize": 32.78713005,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:32:12.691Z"
+  "updatedAt": "2026-12-18T15:32:15.056Z"
 }
