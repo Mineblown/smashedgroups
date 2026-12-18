@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797608856170,
+      "updatedAt": 1797608857651,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -716,7 +716,7 @@
           "action": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Roll  dice!!!",
+            "titleValue": "Roll dice!!!",
             "textValue": "Roll a dice!!!\nGive out what it lands on",
             "textSizing": "auto",
             "titleFontSize": 42.25896761999999,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:47:37.740Z"
+  "updatedAt": "2026-12-18T15:47:39.194Z"
 }
