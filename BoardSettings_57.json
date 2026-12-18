@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797599826823,
+      "updatedAt": 1797599847839,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 154.89319999999998,
-          "spawnHeight": 150.955,
+          "spawnWidth": 150.898,
+          "spawnHeight": 150.898,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -830,11 +830,11 @@
           "start": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Blackout!",
-            "textValue": "Bestel can't make it to Beerpong\n(Skip 2 turns)",
+            "titleValue": "Vrchat Streamer",
+            "textValue": "Drink 5 if you are more than 50% skin/fur",
             "textSizing": "auto",
-            "titleFontSize": 32.394943,
-            "bodyFontSize": 25.134007500000003,
+            "titleFontSize": 32.3704786,
+            "bodyFontSize": 25.115026500000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -858,12 +858,12 @@
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
               "numberFill": "#ffffff",
-              "surfaceOpacity": 0.01
+              "surfaceOpacity": 1
             },
-            "surfaceOpacity": 0.01,
+            "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 154.89319999999998,
-            "height": 150.955
+            "width": 150.898,
+            "height": 150.898
           },
           "number": {
             "shape": "roundedRect",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T13:17:08.221Z"
+  "updatedAt": "2026-12-18T13:17:28.829Z"
 }
