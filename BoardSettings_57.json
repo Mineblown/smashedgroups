@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797607422043,
+      "updatedAt": 1797607425229,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -516,7 +516,7 @@
             "dashSpacing": 1
           },
           "text": {
-            "fill": "#ff0000",
+            "fill": "#ffffff",
             "stroke": "#334155",
             "strokeWidth": 2,
             "opacity": 1,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:23:43.579Z"
+  "updatedAt": "2026-12-18T15:23:46.759Z"
 }
