@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797606674935,
+      "updatedAt": 1797606680526,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -716,7 +716,7 @@
           "action": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
+            "titleValue": "Drink 10",
             "textValue": "Complete the action",
             "textSizing": "auto",
             "titleFontSize": 46.23971450266444,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:11:16.551Z"
+  "updatedAt": "2026-12-18T15:11:22.119Z"
 }
