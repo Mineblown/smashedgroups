@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797608529064,
+      "updatedAt": 1797608535209,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -717,7 +717,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "DOOM!!!",
-            "textValue": "Drink for every drink given or taken\nwhile you are ",
+            "textValue": "Drink for every drink given or taken\n",
             "textSizing": "auto",
             "titleFontSize": 42.25896761999999,
             "bodyFontSize": 32.78713005,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:42:10.647Z"
+  "updatedAt": "2026-12-18T15:42:16.761Z"
 }
