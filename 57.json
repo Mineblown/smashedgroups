@@ -26,7 +26,7 @@
   "coOwners": [],
   "landingPageUrl": "https://vrclink.com/u/57",
   "billboardData": {
-    "atlasUrl": "https://raw.githubusercontent.com/Mineblown/smashedgroups/main/57_billboard_atlas.png?v=1790447712291",
+    "atlasUrl": "https://raw.githubusercontent.com/Mineblown/smashedgroups/main/57_billboard_atlas.png?v=1797599660152",
     "images": [
       {
         "name": "VRChat_2024-09-22_02-40-09.041_1920x1080.png",
@@ -38,19 +38,10 @@
         ]
       },
       {
-        "name": "VRChat_2026-01-11_00-14-49.578_1920x1080.png",
-        "uv": [
-          0.5,
-          0,
-          0.5,
-          0.3333333333333333
-        ]
-      },
-      {
         "name": "VRChat_2026-08-14_20-59-59.784_1920x1080.png",
         "uv": [
+          0.5,
           0,
-          0.3333333333333333,
           0.5,
           0.3333333333333333
         ]
@@ -58,7 +49,7 @@
       {
         "name": "VRChat_2026-08-06_23-19-06.774_1920x1080.png",
         "uv": [
-          0.5,
+          0,
           0.3333333333333333,
           0.5,
           0.3333333333333333
@@ -67,6 +58,15 @@
       {
         "name": "VRChat_2026-08-08_01-01-22.190_1920x1080.png",
         "uv": [
+          0.5,
+          0.3333333333333333,
+          0.5,
+          0.3333333333333333
+        ]
+      },
+      {
+        "name": "VRChat_2025-11-23_07-00-39.954_1920x1080.png",
+        "uv": [
           0,
           0.6666666666666666,
           0.5,
@@ -74,7 +74,7 @@
         ]
       },
       {
-        "name": "VRChat_2025-11-23_07-00-39.954_1920x1080.png",
+        "name": "VRChat_2026-07-25_05-36-45.045_2560x1440.png",
         "uv": [
           0.5,
           0.6666666666666666,
