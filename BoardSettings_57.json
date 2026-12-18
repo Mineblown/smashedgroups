@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797607565259,
+      "updatedAt": 1797607568757,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -717,7 +717,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Pick Someone",
-            "textValue": " move back 4 spaces",
+            "textValue": "they move back 4 spaces",
             "textSizing": "auto",
             "titleFontSize": 42.25896761999999,
             "bodyFontSize": 32.78713005,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:26:06.800Z"
+  "updatedAt": "2026-12-18T15:26:10.440Z"
 }
