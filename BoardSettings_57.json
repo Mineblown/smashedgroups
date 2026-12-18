@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797609186577,
+      "updatedAt": 1797609192536,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -716,7 +716,7 @@
           "action": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "Drink 10",
+            "titleValue": "Roll dice",
             "textValue": "1 move to pink space\n2-3 Take 10\n4-5 Give 10\n6 Waterfall",
             "textSizing": "auto",
             "titleFontSize": 42.25896761999999,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:53:08.104Z"
+  "updatedAt": "2026-12-18T15:53:14.101Z"
 }
