@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797609218705,
+      "updatedAt": 1797609221819,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -717,7 +717,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Roll dice!!!",
-            "textValue": "1 move to Pink\n2-3 Take 10\n4-5 Give 10\n6 Waterfall",
+            "textValue": "1 move to Pink B\n2-3 Take 10\n4-5 Give 10\n6 Waterfall",
             "textSizing": "auto",
             "titleFontSize": 42.25896761999999,
             "bodyFontSize": 32.78713005,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:53:40.304Z"
+  "updatedAt": "2026-12-18T15:53:43.401Z"
 }
