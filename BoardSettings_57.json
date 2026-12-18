@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797607332142,
+      "updatedAt": 1797607336255,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -717,7 +717,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "Deflect",
-            "textValue": "give out 2x the drinks given to you\non this ",
+            "textValue": "give out 2x the drinks given to you\non this tile",
             "textSizing": "auto",
             "titleFontSize": 42.25896761999999,
             "bodyFontSize": 32.78713005,
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:22:13.699Z"
+  "updatedAt": "2026-12-18T15:22:17.842Z"
 }
