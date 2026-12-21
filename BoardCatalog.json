@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "nextBoardId": 25,
+  "nextBoardId": 26,
   "freeBoardIds": [],
   "boards": [
     {
@@ -434,6 +434,24 @@
       "sourceBoardId": 0,
       "createdAt": "2026-12-21T16:41:53.651Z",
       "updatedAt": "2026-12-21T16:41:53.651Z"
+    },
+    {
+      "id": 25,
+      "name": "Untitled board",
+      "ownerId": "3",
+      "ownerName": "Smashed Official",
+      "official": false,
+      "shareMode": "private",
+      "shared": false,
+      "allowCopy": false,
+      "listed": true,
+      "disabled": false,
+      "image": "Board_25.png",
+      "project": "Board_25.project.json",
+      "revision": 0,
+      "sourceBoardId": 0,
+      "createdAt": "2026-12-21T16:41:55.501Z",
+      "updatedAt": "2026-12-21T16:41:55.501Z"
     }
   ]
 }
