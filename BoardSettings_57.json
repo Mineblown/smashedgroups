@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797980157113,
+      "updatedAt": 1797980158888,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -793,7 +793,7 @@
             "shape": "hexagon",
             "colorMode": "tools",
             "titleValue": "UNLUCKY",
-            "textValue": "IF YOU DIDN'T ROLL A even TO LAND ON THIS SPOT MOVE BACK 1",
+            "textValue": "IF YOU DIDN'T ROLL A e TO LAND ON THIS SPOT MOVE BACK 1",
             "textSizing": "custom",
             "titleFontSize": 40,
             "bodyFontSize": 36,
@@ -984,5 +984,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T22:55:57.179Z"
+  "updatedAt": "2026-12-22T22:55:59.056Z"
 }
