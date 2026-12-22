@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1797980284993,
+      "updatedAt": 1797980291745,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -631,7 +631,7 @@
         "quickPresetDefaults": {
           "shape": "hexagon",
           "spawnWidth": 225.9090999999999,
-          "spawnHeight": 231.01439999999997,
+          "spawnHeight": 230.4192,
           "colorMode": "tools",
           "badgePosition": "bottomLeft",
           "badgeShape": "circle"
@@ -792,11 +792,11 @@
           "action": {
             "shape": "hexagon",
             "colorMode": "tools",
-            "titleValue": "UNLUCKY",
-            "textValue": "IF YOU DIDN'T ROLL A EVEN NUMBER MOVE BACK 1",
+            "titleValue": "ROLL DICE!!!",
+            "textValue": "DRINK WHAT IT LANDS ON  AND GIVE OUT DOUBLE",
             "textSizing": "custom",
-            "titleFontSize": 40,
-            "bodyFontSize": 32,
+            "titleFontSize": 47,
+            "bodyFontSize": 30,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -813,7 +813,7 @@
             "badgePosition": "bottomLeft",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#1d8b67",
+              "surface": "#0000ff",
               "border": "#b8b8ff",
               "borderWidth": 3,
               "badge": "#ff0000",
@@ -825,7 +825,7 @@
             "surfaceOpacity": 1,
             "styleLinkId": "",
             "width": 225.9090999999999,
-            "height": 231.01439999999997
+            "height": 230.4192
           },
           "start": {
             "shape": "roundedRect",
@@ -984,5 +984,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T22:58:05.089Z"
+  "updatedAt": "2026-12-22T22:58:11.791Z"
 }
