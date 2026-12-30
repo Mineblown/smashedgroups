@@ -2994,5 +2994,17 @@
       "id": 240,
       "name": "TKC"
     }
+  ],
+  "Raynclouds": [
+    {
+      "id": 241,
+      "name": "Rayndrop Pit Top"
+    }
+  ],
+  "DozerDoggo": [
+    {
+      "id": 241,
+      "name": "Rayndrop Pit Top"
+    }
   ]
 }
