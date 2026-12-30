@@ -7,7 +7,7 @@
       "id": "sp_myarp3dg_o63ewi",
       "name": "Default",
       "createdAt": 1798673391700,
-      "updatedAt": 1798673452597,
+      "updatedAt": 1798673455599,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -518,7 +518,7 @@
           "text": {
             "fill": "#ffffff",
             "stroke": "#334155",
-            "strokeWidth": 2,
+            "strokeWidth": 13,
             "opacity": 1,
             "fillOpacity": 1,
             "strokeGradientEnabled": false,
@@ -679,5 +679,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T23:30:55.098Z"
+  "updatedAt": "2026-12-30T23:30:58.060Z"
 }
