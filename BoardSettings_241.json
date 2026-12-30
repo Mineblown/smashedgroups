@@ -7,7 +7,7 @@
       "id": "sp_myarp3dg_o63ewi",
       "name": "Default",
       "createdAt": 1798673391700,
-      "updatedAt": 1798673455599,
+      "updatedAt": 1798673462078,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -524,10 +524,10 @@
             "strokeGradientEnabled": false,
             "strokeGradientColor": "#38bdf8",
             "strokeGradientAngle": 0,
-            "spawnWidth": 522,
-            "spawnHeight": 207.0272,
-            "spawnScaleX": 1,
-            "spawnScaleY": 1,
+            "spawnWidth": 733.3947324003611,
+            "spawnHeight": 300,
+            "spawnScaleX": 1.3759751076929851,
+            "spawnScaleY": 1.3759751076929851,
             "fontFamily": "Inter",
             "fontSize": 84,
             "lineHeight": 1.16,
@@ -679,5 +679,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T23:30:58.060Z"
+  "updatedAt": "2026-12-30T23:31:04.572Z"
 }
