@@ -31,7 +31,7 @@
         "k": "pit-stop",
         "t": "Pit Stop",
         "e": 0,
-        "x": "{title=Get Wrekt, Raynclouds} ~d 1 for every Final Fantasy game you have played {color=#0000FF}Group{/color}"
+        "x": "{title=Get Wrekt, Raynclouds} ~d 1 for every Final Fantasy game you have played {color=#0000FF}(Group){/color}"
       }
     ]
   }
