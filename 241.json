@@ -24,5 +24,15 @@
     "Raynclouds"
   ],
   "coOwners": [],
-  "landingPageUrl": "https://vrclink.com/u/241"
+  "landingPageUrl": "https://vrclink.com/u/241",
+  "spinbottle": {
+    "categories": [
+      {
+        "k": "pit-stop",
+        "t": "Pit Stop",
+        "e": 0,
+        "x": "{title=Get Wrekt, Raynclouds} ~d 1 for every Final Fantasy game you have played {color=#0000FF}Group{/color}"
+      }
+    ]
+  }
 }
