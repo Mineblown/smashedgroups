@@ -32,67 +32,8 @@
   ],
   "coOwners": [],
   "landingPageUrl": "https://vrclink.com/p/virtual-vixens",
-  "billboardData": {
-    "atlasUrl": "https://raw.githubusercontent.com/Mineblown/smashedgroups/main/66_billboard_atlas.png?v=1796413990817",
-    "images": [
-      {
-        "name": "1.png",
-        "uv": [
-          0,
-          0,
-          0.5,
-          0.3333333333333333
-        ]
-      },
-      {
-        "name": "2.png",
-        "uv": [
-          0.5,
-          0,
-          0.5,
-          0.3333333333333333
-        ]
-      },
-      {
-        "name": "3.png",
-        "uv": [
-          0,
-          0.3333333333333333,
-          0.5,
-          0.3333333333333333
-        ]
-      },
-      {
-        "name": "4.png",
-        "uv": [
-          0.5,
-          0.3333333333333333,
-          0.5,
-          0.3333333333333333
-        ]
-      },
-      {
-        "name": "5.png",
-        "uv": [
-          0,
-          0.6666666666666666,
-          0.5,
-          0.3333333333333333
-        ]
-      },
-      {
-        "name": "6.png",
-        "uv": [
-          0.5,
-          0.6666666666666666,
-          0.5,
-          0.3333333333333333
-        ]
-      }
-    ]
-  },
   "posterEnabled": true,
-  "groupPhotosEnabled": true,
+  "groupPhotosEnabled": false,
   "boardGames": {
     "enabled": true,
     "defaultBoardId": 10,
