@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798738456036,
+      "updatedAt": 1798738460122,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -796,7 +796,7 @@
             "textValue": "ROLL TWICE MOVE ONLY IF BOTH ARE ODD OR EVEN OTHERWISE DRINK 4",
             "textSizing": "custom",
             "titleFontSize": 30,
-            "bodyFontSize": 26,
+            "bodyFontSize": 16,
             "titleFontWeight": "bold",
             "titleFontStyle": "normal",
             "titleUnderline": false,
@@ -984,5 +984,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T17:34:17.552Z"
+  "updatedAt": "2026-12-31T17:34:21.688Z"
 }
