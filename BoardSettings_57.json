@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798822977716,
+      "updatedAt": 1798822980841,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -946,9 +946,9 @@
             "colorMode": "tools",
             "titleValue": "BONUS",
             "textValue": "Add instruction",
-            "textSizing": "custom",
-            "titleFontSize": 31,
-            "bodyFontSize": 24,
+            "textSizing": "auto",
+            "titleFontSize": 30.80557248,
+            "bodyFontSize": 23.9008752,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:02:58.689Z"
+  "updatedAt": "2027-01-01T17:03:01.812Z"
 }
