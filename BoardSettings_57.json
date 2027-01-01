@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798825502958,
+      "updatedAt": 1798825507516,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.69439999999997,
-          "spawnHeight": 143.6064,
+          "spawnWidth": 146.5248,
+          "spawnHeight": 140.32319999999999,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "GROUPSHOT",
-            "textValue": "X5",
-            "textSizing": "custom",
-            "titleFontSize": 20,
-            "bodyFontSize": 24,
+            "titleValue": "PENALTY 12",
+            "textValue": "ROLL D20 DRINK 2x",
+            "textSizing": "auto",
+            "titleFontSize": 30.08023419398868,
+            "bodyFontSize": 23.33811273671536,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -961,14 +961,14 @@
             "bodyLinethrough": false,
             "bodyLineHeight": 1.06,
             "bodyCharSpacing": 0,
-            "showNumber": true,
+            "showNumber": false,
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#0000ff",
+              "surface": "#000000",
               "border": "#b8b8ff",
               "borderWidth": 3,
-              "badge": "#00008a",
+              "badge": "#78350f",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
               "numberFill": "#ffffff",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.69439999999997,
-            "height": 143.6064
+            "width": 146.5248,
+            "height": 140.32319999999999
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:45:03.928Z"
+  "updatedAt": "2027-01-01T17:45:08.427Z"
 }
