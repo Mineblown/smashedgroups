@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798826014904,
+      "updatedAt": 1798826016831,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -944,7 +944,7 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "GR",
+            "titleValue": "GROUP",
             "textValue": "WATERFALL!!!",
             "textSizing": "custom",
             "titleFontSize": 22,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:53:35.783Z"
+  "updatedAt": "2027-01-01T17:53:37.731Z"
 }
