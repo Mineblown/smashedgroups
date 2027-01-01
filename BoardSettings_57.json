@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798831233237,
+      "updatedAt": 1798831240349,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "FURRY AVATARS DRINK 5",
+            "textValue": "FURRY AVATARS TAKE 5",
             "textSizing": "custom",
             "titleFontSize": 31,
             "bodyFontSize": 24,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:20:34.127Z"
+  "updatedAt": "2027-01-01T19:20:41.248Z"
 }
