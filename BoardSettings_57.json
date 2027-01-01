@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798832251769,
+      "updatedAt": 1798832254279,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -948,7 +948,7 @@
             "textValue": "EVER FALLEN ASLEEP IN VR TAKE 6",
             "textSizing": "custom",
             "titleFontSize": 31,
-            "bodyFontSize": 31,
+            "bodyFontSize": 29,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:37:32.632Z"
+  "updatedAt": "2027-01-01T19:37:35.158Z"
 }
