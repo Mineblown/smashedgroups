@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798822239127,
+      "updatedAt": 1798822277599,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.8864,
-          "spawnHeight": 143.5872,
+          "spawnWidth": 342.52639999999997,
+          "spawnHeight": 700.5466429043838,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "PENALTY",
-            "textValue": "Add instruction",
+            "titleValue": "",
+            "textValue": "",
             "textSizing": "auto",
-            "titleFontSize": 30.813813119999995,
-            "bodyFontSize": 23.9072688,
+            "titleFontSize": 50,
+            "bodyFontSize": 44,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -965,9 +965,9 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#000000",
+              "surface": "#ff0000",
               "border": "#b8b8ff",
-              "borderWidth": 3,
+              "borderWidth": 5,
               "badge": "#78350f",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.8864,
-            "height": 143.5872
+            "width": 342.52639999999997,
+            "height": 700.5466429043838
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T16:50:40.061Z"
+  "updatedAt": "2027-01-01T16:51:18.578Z"
 }
