@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798831305307,
+      "updatedAt": 1798831307441,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -944,7 +944,7 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "CHU",
+            "titleValue": "CHUG 5s",
             "textValue": "",
             "textSizing": "custom",
             "titleFontSize": 31,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:21:46.166Z"
+  "updatedAt": "2027-01-01T19:21:48.301Z"
 }
