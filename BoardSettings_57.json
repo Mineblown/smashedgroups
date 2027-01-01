@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798831142688,
+      "updatedAt": 1798831151520,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "EVERYONE NOT WEARING SHOES ",
+            "textValue": "EVERYONE NOT WEARING SHOES DRINKS %",
             "textSizing": "auto",
             "titleFontSize": 30.817933439999997,
             "bodyFontSize": 23.910465600000002,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:19:03.665Z"
+  "updatedAt": "2027-01-01T19:19:12.394Z"
 }
