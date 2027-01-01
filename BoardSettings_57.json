@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798824958607,
+      "updatedAt": 1798824963450,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -946,9 +946,9 @@
             "colorMode": "tools",
             "titleValue": "BAD START",
             "textValue": "GO BACK TO START AND TAKE 8",
-            "textSizing": "auto",
-            "titleFontSize": 30.813813119999995,
-            "bodyFontSize": 23.9072688,
+            "textSizing": "custom",
+            "titleFontSize": 31,
+            "bodyFontSize": 21,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:35:59.522Z"
+  "updatedAt": "2027-01-01T17:36:04.375Z"
 }
