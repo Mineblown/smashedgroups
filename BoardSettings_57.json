@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798831391341,
+      "updatedAt": 1798831395161,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,10 +945,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "ROLL A D6",
-            "textValue": "GIVE SOMEONE THE CORRESPONDING PENALTY",
+            "textValue": "1-2 TAKE 5\n3-4 GIVE 5\n5-6 GIVE/TAKE10",
             "textSizing": "custom",
             "titleFontSize": 31,
-            "bodyFontSize": 14,
+            "bodyFontSize": 10,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -965,7 +965,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#800080",
+              "surface": "#0000ff",
               "border": "#b8b8ff",
               "borderWidth": 3,
               "badge": "#00008a",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:23:12.220Z"
+  "updatedAt": "2027-01-01T19:23:16.041Z"
 }
