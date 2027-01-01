@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798831620862,
+      "updatedAt": 1798831631382,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "ROLL A D20",
-            "textValue": "TAKE ",
+            "textValue": "DRINK ",
             "textSizing": "auto",
             "titleFontSize": 30.817933439999997,
             "bodyFontSize": 23.910465600000002,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:27:01.756Z"
+  "updatedAt": "2027-01-01T19:27:12.286Z"
 }
