@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798832424948,
+      "updatedAt": 1798832444835,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.69439999999997,
-          "spawnHeight": 143.6064,
+          "spawnWidth": 148.5024,
+          "spawnHeight": 143.62560000000002,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -945,10 +945,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "FBT USER TAKE 4",
+            "textValue": "MOVE",
             "textSizing": "auto",
-            "titleFontSize": 30.817933439999997,
-            "bodyFontSize": 23.910465600000002,
+            "titleFontSize": 30.822053760000003,
+            "bodyFontSize": 23.913662400000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.69439999999997,
-            "height": 143.6064
+            "width": 148.5024,
+            "height": 143.62560000000002
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:40:25.797Z"
+  "updatedAt": "2027-01-01T19:40:45.720Z"
 }
