@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798830292479,
+      "updatedAt": 1798830294264,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "ROLL A D6",
-            "textValue": "1-2 DRINK 5\n3-4 GIVE 5\n5-6 GIVE/",
+            "textValue": "1-2 DRINK 5\n3-4 GIVE 5\n5-6 GIVE/TAKE",
             "textSizing": "custom",
             "titleFontSize": 31,
             "bodyFontSize": 17,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:04:53.376Z"
+  "updatedAt": "2027-01-01T19:04:55.116Z"
 }
