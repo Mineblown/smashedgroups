@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798830557332,
+      "updatedAt": 1798830583218,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,10 +945,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "ROLL A D6",
-            "textValue": "GIVE SOMEONE THE CORRESPONDING PENALTY",
-            "textSizing": "custom",
-            "titleFontSize": 31,
-            "bodyFontSize": 14,
+            "textValue": "g",
+            "textSizing": "auto",
+            "titleFontSize": 30.813813119999995,
+            "bodyFontSize": 23.9072688,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:09:18.245Z"
+  "updatedAt": "2027-01-01T19:09:44.066Z"
 }
