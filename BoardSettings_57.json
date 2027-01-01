@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798825500538,
+      "updatedAt": 1798825502958,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "GROUPSHOT",
-            "textValue": "TAKES 5",
+            "textValue": "X5",
             "textSizing": "custom",
             "titleFontSize": 20,
             "bodyFontSize": 24,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:45:01.746Z"
+  "updatedAt": "2027-01-01T17:45:03.928Z"
 }
