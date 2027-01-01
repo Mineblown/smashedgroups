@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798824865888,
+      "updatedAt": 1798824869410,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -946,9 +946,9 @@
             "colorMode": "tools",
             "titleValue": "PENALTY 10",
             "textValue": "UNTIL NEXT TURN DRINK FOR EVERY DRINK GIVEN/TAKEN",
-            "textSizing": "auto",
-            "titleFontSize": 30.113358719999994,
-            "bodyFontSize": 23.363812799999998,
+            "textSizing": "custom",
+            "titleFontSize": 30,
+            "bodyFontSize": 19,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:34:26.808Z"
+  "updatedAt": "2027-01-01T17:34:30.362Z"
 }
