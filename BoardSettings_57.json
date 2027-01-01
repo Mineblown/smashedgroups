@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798823780105,
+      "updatedAt": 1798823783718,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -946,9 +946,9 @@
             "colorMode": "tools",
             "titleValue": "RESET",
             "textValue": "MOVE BACK TO LAST CHECKPOINT",
-            "textSizing": "auto",
-            "titleFontSize": 30.8096928,
-            "bodyFontSize": 23.904072000000003,
+            "textSizing": "custom",
+            "titleFontSize": 31,
+            "bodyFontSize": 12,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:16:21.107Z"
+  "updatedAt": "2027-01-01T17:16:24.689Z"
 }
