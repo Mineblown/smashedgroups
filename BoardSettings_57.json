@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798830911376,
+      "updatedAt": 1798830914371,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "FURRY AVATARS DRINK",
+            "textValue": "FURRY AVATARS DRINK 5",
             "textSizing": "custom",
             "titleFontSize": 31,
             "bodyFontSize": 24,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:15:12.246Z"
+  "updatedAt": "2027-01-01T19:15:15.238Z"
 }
