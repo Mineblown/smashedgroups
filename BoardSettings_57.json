@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798825150916,
+      "updatedAt": 1798825152568,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -944,7 +944,7 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
+            "titleValue": "BOSS",
             "textValue": "Add instruction",
             "textSizing": "auto",
             "titleFontSize": 30.8096928,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:39:11.828Z"
+  "updatedAt": "2027-01-01T17:39:13.521Z"
 }
