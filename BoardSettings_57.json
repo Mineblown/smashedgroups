@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798831979809,
+      "updatedAt": 1798831981789,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "SANIC",
-            "textValue": "MOVE 2 YOUR ROLL NEXT TURN",
+            "textValue": "MOVE 2X YOUR ROLL NEXT TURN",
             "textSizing": "custom",
             "titleFontSize": 31,
             "bodyFontSize": 14,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:33:00.726Z"
+  "updatedAt": "2027-01-01T19:33:02.670Z"
 }
