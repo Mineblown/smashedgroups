@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798831422758,
+      "updatedAt": 1798831432595,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.5024,
-          "spawnHeight": 143.62560000000002,
+          "spawnWidth": 148.69439999999997,
+          "spawnHeight": 143.6064,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -948,7 +948,7 @@
             "textValue": "GIVE SOMEONE THE CORRESPONDING PENALTY",
             "textSizing": "custom",
             "titleFontSize": 31,
-            "bodyFontSize": 12,
+            "bodyFontSize": 13,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.5024,
-            "height": 143.62560000000002
+            "width": 148.69439999999997,
+            "height": 143.6064
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:23:43.662Z"
+  "updatedAt": "2027-01-01T19:23:53.507Z"
 }
