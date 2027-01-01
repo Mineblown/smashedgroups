@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798830914371,
+      "updatedAt": 1798830916042,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,10 +945,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "FURRY AVATARS DRINK 5",
-            "textSizing": "custom",
-            "titleFontSize": 31,
-            "bodyFontSize": 24,
+            "textValue": "t",
+            "textSizing": "auto",
+            "titleFontSize": 30.813813119999995,
+            "bodyFontSize": 23.9072688,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:15:15.238Z"
+  "updatedAt": "2027-01-01T19:15:16.929Z"
 }
