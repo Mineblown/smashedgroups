@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798824174944,
+      "updatedAt": 1798824211090,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "ROLL A D12",
-            "textValue": "DO THE CORESPONDING PENALTY",
+            "textValue": "DO THE \nCORESPONDING PENALTY",
             "textSizing": "auto",
             "titleFontSize": 30.8096928,
             "bodyFontSize": 23.904072000000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:22:55.857Z"
+  "updatedAt": "2027-01-01T17:23:32.025Z"
 }
