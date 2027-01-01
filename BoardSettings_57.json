@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798827004662,
+      "updatedAt": 1798827008941,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "ROLL A D6",
-            "textValue": "1-3 TAKE 4\n4-6 MOVE BACK TO 14",
+            "textValue": "1-5 TAKE 4\n4-6 MOVE BACK TO 14",
             "textSizing": "custom",
             "titleFontSize": 31,
             "bodyFontSize": 13,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T18:10:05.549Z"
+  "updatedAt": "2027-01-01T18:10:09.857Z"
 }
