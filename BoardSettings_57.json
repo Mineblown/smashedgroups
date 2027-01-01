@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798821396924,
+      "updatedAt": 1798821399631,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 200.02842364271362,
-          "spawnHeight": 192.01391633964596,
+          "spawnWidth": 149.2992,
+          "spawnHeight": 143.5488,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "START",
-            "textValue": "",
+            "titleValue": "BONUS",
+            "textValue": "Add instruction",
             "textSizing": "auto",
-            "titleFontSize": 41.20618644648802,
-            "bodyFontSize": 31.970317070551054,
+            "titleFontSize": 30.80557248,
+            "bodyFontSize": 23.9008752,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 200.02842364271362,
-            "height": 192.01391633964596
+            "width": 149.2992,
+            "height": 143.5488
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T16:36:37.889Z"
+  "updatedAt": "2027-01-01T16:36:40.583Z"
 }
