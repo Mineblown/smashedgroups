@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798823572035,
+      "updatedAt": 1798823575461,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "PENALTY 6",
-            "textValue": "CHUG ",
+            "textValue": "CHUG 10s",
             "textSizing": "auto",
             "titleFontSize": 30.08023419398868,
             "bodyFontSize": 23.33811273671536,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:12:52.975Z"
+  "updatedAt": "2027-01-01T17:12:56.376Z"
 }
