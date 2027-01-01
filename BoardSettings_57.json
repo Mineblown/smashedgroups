@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798826501074,
+      "updatedAt": 1798826504106,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "ROLL A D6",
-            "textValue": "GIVE SOMEONE THE ",
+            "textValue": "GIVE SOMEONE THE CORRES",
             "textSizing": "auto",
             "titleFontSize": 30.813813119999995,
             "bodyFontSize": 23.9072688,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T18:01:41.996Z"
+  "updatedAt": "2027-01-01T18:01:44.997Z"
 }
