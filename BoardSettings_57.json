@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798830923410,
+      "updatedAt": 1798830926350,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "E.GIRL",
+            "textValue": "E-",
             "textSizing": "auto",
             "titleFontSize": 30.817933439999997,
             "bodyFontSize": 23.910465600000002,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:15:24.358Z"
+  "updatedAt": "2027-01-01T19:15:27.234Z"
 }
