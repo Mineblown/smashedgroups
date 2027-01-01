@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798831490435,
+      "updatedAt": 1798831494734,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -944,7 +944,7 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
+            "titleValue": "ROLL AA",
             "textValue": "GIVE SOMEONE THE CORRESPONDING PENALTY",
             "textSizing": "custom",
             "titleFontSize": 31,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:24:51.292Z"
+  "updatedAt": "2027-01-01T19:24:55.585Z"
 }
