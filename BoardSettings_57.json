@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798822647732,
+      "updatedAt": 1798822649939,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "FINISH",
-            "textValue": "You Won!\nR",
+            "textValue": "You Won!\nRoll ",
             "textSizing": "auto",
             "titleFontSize": 42.87512713999999,
             "bodyFontSize": 33.26518485,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T16:57:28.689Z"
+  "updatedAt": "2027-01-01T16:57:30.873Z"
 }
