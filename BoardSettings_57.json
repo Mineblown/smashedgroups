@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798831778405,
+      "updatedAt": 1798831784433,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "DRINK %\nOF SKIN SHOWING ON AVATAR",
+            "textValue": "DRINK %\nOF SKIN SHOWING ON YOUR AVATAR",
             "textSizing": "custom",
             "titleFontSize": 31,
             "bodyFontSize": 16,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:29:39.261Z"
+  "updatedAt": "2027-01-01T19:29:45.283Z"
 }
