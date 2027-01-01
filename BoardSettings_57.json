@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798826859546,
+      "updatedAt": 1798826861205,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 208.2881,
-          "spawnHeight": 199.6163,
+          "spawnWidth": 148.8864,
+          "spawnHeight": 143.5872,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "FINISH",
-            "textValue": "You Won!\nRoll D20 and give out X2",
-            "textSizing": "auto",
-            "titleFontSize": 42.837657979999996,
-            "bodyFontSize": 33.23611395,
+            "titleValue": "GROUPSHOT",
+            "textValue": "X5",
+            "textSizing": "custom",
+            "titleFontSize": 20,
+            "bodyFontSize": 24,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -961,14 +961,14 @@
             "bodyLinethrough": false,
             "bodyLineHeight": 1.06,
             "bodyCharSpacing": 0,
-            "showNumber": false,
+            "showNumber": true,
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#400040",
+              "surface": "#8000ff",
               "border": "#b8b8ff",
               "borderWidth": 3,
-              "badge": "#78350f",
+              "badge": "#00008a",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
               "numberFill": "#ffffff",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 208.2881,
-            "height": 199.6163
+            "width": 148.8864,
+            "height": 143.5872
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T18:07:40.441Z"
+  "updatedAt": "2027-01-01T18:07:42.142Z"
 }
