@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798830594982,
+      "updatedAt": 1798830598553,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -948,7 +948,7 @@
             "textValue": "GIVE SOMEONE THE CORRESPONDING PENALTY",
             "textSizing": "custom",
             "titleFontSize": 31,
-            "bodyFontSize": 15,
+            "bodyFontSize": 13,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:09:55.924Z"
+  "updatedAt": "2027-01-01T19:09:59.449Z"
 }
