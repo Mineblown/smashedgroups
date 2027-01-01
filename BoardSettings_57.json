@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798822376684,
+      "updatedAt": 1798822378770,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 129.28374832255122,
-          "spawnHeight": 124.68225054229148,
+          "spawnWidth": 476.8918815070438,
+          "spawnHeight": 579.5722175982568,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "PENALTY",
-            "textValue": "Add instruction",
+            "titleValue": "",
+            "textValue": "",
             "textSizing": "auto",
-            "titleFontSize": 26.75681096637575,
-            "bodyFontSize": 20.75959471529153,
+            "titleFontSize": 50,
+            "bodyFontSize": 44,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -965,9 +965,9 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#000000",
+              "surface": "#ff0000",
               "border": "#b8b8ff",
-              "borderWidth": 3,
+              "borderWidth": 5,
               "badge": "#78350f",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 129.28374832255122,
-            "height": 124.68225054229148
+            "width": 476.8918815070438,
+            "height": 579.5722175982568
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T16:52:57.617Z"
+  "updatedAt": "2027-01-01T16:52:59.711Z"
 }
