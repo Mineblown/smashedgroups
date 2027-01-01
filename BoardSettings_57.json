@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798830891279,
+      "updatedAt": 1798830895779,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,10 +945,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "NSFW AVATARS DRINK 5",
-            "textSizing": "auto",
-            "titleFontSize": 30.813813119999995,
-            "bodyFontSize": 23.9072688,
+            "textValue": "t",
+            "textSizing": "custom",
+            "titleFontSize": 31,
+            "bodyFontSize": 24,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:14:52.117Z"
+  "updatedAt": "2027-01-01T19:14:56.663Z"
 }
