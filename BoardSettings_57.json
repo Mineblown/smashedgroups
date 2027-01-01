@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798831584886,
+      "updatedAt": 1798831588814,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,10 +945,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "PENALTY 11",
-            "textValue": "NEXT 3 TURNS MOVE X0.5 YOUR ROLLS",
+            "textValue": "NEXT 3 TURNS MOVE X0,5 YOUR ROLLS",
             "textSizing": "auto",
-            "titleFontSize": 30.113358719999994,
-            "bodyFontSize": 23.363812799999998,
+            "titleFontSize": 30.144261119999996,
+            "bodyFontSize": 23.3877888,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T19:26:25.752Z"
+  "updatedAt": "2027-01-01T19:26:29.659Z"
 }
