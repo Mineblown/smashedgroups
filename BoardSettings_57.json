@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798826579881,
+      "updatedAt": 1798826597105,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -944,8 +944,8 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "TAKE 4",
-            "textValue": "MOVE BACK TO 43",
+            "titleValue": "G",
+            "textValue": "",
             "textSizing": "auto",
             "titleFontSize": 30.813813119999995,
             "bodyFontSize": 23.9072688,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T18:03:00.820Z"
+  "updatedAt": "2027-01-01T18:03:18.032Z"
 }
