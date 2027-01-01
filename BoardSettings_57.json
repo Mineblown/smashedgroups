@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798822565455,
+      "updatedAt": 1798822586205,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 435.18736931141206,
-          "spawnHeight": 535.6967484786154,
+          "spawnWidth": 208.7343,
+          "spawnHeight": 199.7909,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
-            "textValue": "",
+            "titleValue": "BONUS",
+            "textValue": "Add instruction",
             "textSizing": "auto",
-            "titleFontSize": 50,
-            "bodyFontSize": 44,
+            "titleFontSize": 42.87512713999999,
+            "bodyFontSize": 33.26518485,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -965,9 +965,9 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff0000",
+              "surface": "#00ff00",
               "border": "#b8b8ff",
-              "borderWidth": 5,
+              "borderWidth": 3,
               "badge": "#78350f",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 435.18736931141206,
-            "height": 535.6967484786154
+            "width": 208.7343,
+            "height": 199.7909
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T16:56:06.399Z"
+  "updatedAt": "2027-01-01T16:56:28.372Z"
 }
