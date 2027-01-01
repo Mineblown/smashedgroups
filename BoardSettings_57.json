@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798825987625,
+      "updatedAt": 1798825997243,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -947,7 +947,7 @@
             "titleValue": "WATERFALL!!!",
             "textValue": "Add instruction",
             "textSizing": "custom",
-            "titleFontSize": 18,
+            "titleFontSize": 22,
             "bodyFontSize": 24,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T17:53:08.576Z"
+  "updatedAt": "2027-01-01T17:53:18.174Z"
 }
