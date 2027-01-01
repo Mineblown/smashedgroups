@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798822665594,
+      "updatedAt": 1798822668369,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "FINISH",
-            "textValue": "You Won!\nRoll D20 and give ",
+            "textValue": "You Won!\nRoll D20 and give out ",
             "textSizing": "auto",
             "titleFontSize": 42.87512713999999,
             "bodyFontSize": 33.26518485,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T16:57:46.538Z"
+  "updatedAt": "2027-01-01T16:57:49.287Z"
 }
