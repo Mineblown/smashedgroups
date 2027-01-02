@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798912727162,
+      "updatedAt": 1798912732428,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.8864,
-          "spawnHeight": 143.5872,
+          "spawnWidth": 148.69439999999997,
+          "spawnHeight": 143.6064,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "BOOST",
-            "textValue": "MOVE 3 UP",
+            "titleValue": "TAKE 4",
+            "textValue": "MOVE BACK TO 8",
             "textSizing": "auto",
-            "titleFontSize": 30.8096928,
-            "bodyFontSize": 23.904072000000003,
+            "titleFontSize": 30.813813119999995,
+            "bodyFontSize": 23.9072688,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -965,7 +965,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#0000ff",
+              "surface": "#408080",
               "border": "#b8b8ff",
               "borderWidth": 3,
               "badge": "#00008a",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.8864,
-            "height": 143.5872
+            "width": 148.69439999999997,
+            "height": 143.6064
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:58:47.361Z"
+  "updatedAt": "2027-01-02T17:58:52.819Z"
 }
