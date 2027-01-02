@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798913302064,
+      "updatedAt": 1798913313995,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 494.1609,
-          "spawnHeight": 605.7270000000001,
+          "spawnWidth": 146.7168,
+          "spawnHeight": 140.31359999999998,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
-            "textValue": "",
+            "titleValue": "PENALTY 1",
+            "textValue": "MOVE BACK 10",
             "textSizing": "auto",
-            "titleFontSize": 50,
-            "bodyFontSize": 44,
+            "titleFontSize": 30.077932370129332,
+            "bodyFontSize": 23.336326838893452,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -965,9 +965,9 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff0000",
+              "surface": "#000000",
               "border": "#b8b8ff",
-              "borderWidth": 5,
+              "borderWidth": 3,
               "badge": "#78350f",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 494.1609,
-            "height": 605.7270000000001
+            "width": 146.7168,
+            "height": 140.31359999999998
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T18:08:22.285Z"
+  "updatedAt": "2027-01-02T18:08:34.177Z"
 }
