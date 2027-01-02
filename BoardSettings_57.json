@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798913415218,
+      "updatedAt": 1798913419016,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 146.41920000000002,
-          "spawnHeight": 140.4672,
+          "spawnWidth": 146.32319999999999,
+          "spawnHeight": 140.6112,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "PENALTY 10",
-            "textValue": "UNTIL NEXT TURN DRINK FOR EVERY DRINK GIVEN/TAKEN",
-            "textSizing": "custom",
-            "titleFontSize": 30,
-            "bodyFontSize": 19,
+            "titleValue": "PENALTY 11",
+            "textValue": "NEXT 3 TURNS MOVE X0,5 YOUR ROLLS",
+            "textSizing": "auto",
+            "titleFontSize": 30.144261119999996,
+            "bodyFontSize": 23.3877888,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 146.41920000000002,
-            "height": 140.4672
+            "width": 146.32319999999999,
+            "height": 140.6112
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T18:10:15.400Z"
+  "updatedAt": "2027-01-02T18:10:19.233Z"
 }
