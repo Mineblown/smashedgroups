@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798913424915,
+      "updatedAt": 1798913434467,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 146.32319999999999,
-          "spawnHeight": 140.6112,
+          "spawnWidth": 146.41920000000002,
+          "spawnHeight": 140.4672,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "PENALTY 11",
-            "textValue": "NEXT 3 TURNS MOVE X0,5 YOUR ROLLS",
+            "titleValue": "PENALTY 12",
+            "textValue": "ROLL D20 DRINK X2",
             "textSizing": "auto",
-            "titleFontSize": 30.144261119999996,
-            "bodyFontSize": 23.3877888,
+            "titleFontSize": 30.113358719999994,
+            "bodyFontSize": 23.363812799999998,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 146.32319999999999,
-            "height": 140.6112
+            "width": 146.41920000000002,
+            "height": 140.4672
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T18:10:25.074Z"
+  "updatedAt": "2027-01-02T18:10:34.614Z"
 }
