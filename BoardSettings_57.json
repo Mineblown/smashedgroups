@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798912586136,
+      "updatedAt": 1798912597742,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.8864,
-          "spawnHeight": 143.5872,
+          "spawnWidth": 149.6064,
+          "spawnHeight": 143.6064,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -945,10 +945,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "DRINK FOR EVERY PLAYER INFRONT ",
+            "textValue": "BUDDYSHOT",
             "textSizing": "auto",
-            "titleFontSize": 30.8096928,
-            "bodyFontSize": 23.904072000000003,
+            "titleFontSize": 30.813813119999995,
+            "bodyFontSize": 23.9072688,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.8864,
-            "height": 143.5872
+            "width": 149.6064,
+            "height": 143.6064
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:56:26.293Z"
+  "updatedAt": "2027-01-02T17:56:37.909Z"
 }
