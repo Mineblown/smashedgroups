@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798912966126,
+      "updatedAt": 1798912972377,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.32,
-          "spawnHeight": 143.6448,
+          "spawnWidth": 148.5024,
+          "spawnHeight": 143.62560000000002,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "ROLL A D6",
-            "textValue": "1-2 GIVE4\n3-4 WATERFALL\n5-6 MOVE UP TO 58",
-            "textSizing": "auto",
-            "titleFontSize": 30.822053760000003,
-            "bodyFontSize": 23.913662400000003,
+            "titleValue": "",
+            "textValue": "CHUG \n5 s\nWITH SOMEONE",
+            "textSizing": "custom",
+            "titleFontSize": 31,
+            "bodyFontSize": 17,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.32,
-            "height": 143.6448
+            "width": 148.5024,
+            "height": 143.62560000000002
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T18:02:46.265Z"
+  "updatedAt": "2027-01-02T18:02:52.518Z"
 }
