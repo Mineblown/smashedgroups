@@ -91,6 +91,7 @@
     "activeBoardIds": [
       2,
       4,
+      8,
       10,
       14,
       19,
@@ -106,6 +107,11 @@
         "id": 4,
         "name": "Mischief V1.0.1",
         "image": "Board_4.png"
+      },
+      {
+        "id": 8,
+        "name": "LuckyBastard",
+        "image": "Board_8.png"
       },
       {
         "id": 10,
