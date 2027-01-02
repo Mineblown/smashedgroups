@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798912148210,
+      "updatedAt": 1798912150381,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.8864,
-          "spawnHeight": 143.5872,
+          "spawnWidth": 148.5024,
+          "spawnHeight": 143.62560000000002,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "BUDDYSHOT",
-            "textValue": "X4",
+            "titleValue": "SLEEPY???",
+            "textValue": "EVER FALLEN ASLEEP IN VR TAKE 6",
             "textSizing": "custom",
-            "titleFontSize": 21,
-            "bodyFontSize": 24,
+            "titleFontSize": 23,
+            "bodyFontSize": 29,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.8864,
-            "height": 143.5872
+            "width": 148.5024,
+            "height": 143.62560000000002
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:49:08.372Z"
+  "updatedAt": "2027-01-02T17:49:10.637Z"
 }
