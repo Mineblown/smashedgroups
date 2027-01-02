@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798913387509,
+      "updatedAt": 1798913396118,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 146.32319999999999,
-          "spawnHeight": 140.6112,
+          "spawnWidth": 146.5248,
+          "spawnHeight": 140.32319999999999,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "PENALTY 7",
-            "textValue": "DRINKS X2 FOR 2 TURNS",
+            "titleValue": "PENALTY 8",
+            "textValue": "SKIP 2 TURNS",
             "textSizing": "auto",
-            "titleFontSize": 30.144261119999996,
-            "bodyFontSize": 23.3877888,
+            "titleFontSize": 30.08023419398868,
+            "bodyFontSize": 23.33811273671536,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 146.32319999999999,
-            "height": 140.6112
+            "width": 146.5248,
+            "height": 140.32319999999999
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T18:09:47.658Z"
+  "updatedAt": "2027-01-02T18:09:56.305Z"
 }
