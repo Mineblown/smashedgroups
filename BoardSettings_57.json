@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798913239223,
+      "updatedAt": 1798913246985,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
-            "textValue": "GIVE 8 TO A TEAM",
-            "textSizing": "auto",
-            "titleFontSize": 30.817933439999997,
-            "bodyFontSize": 23.910465600000002,
+            "titleValue": "GROUP",
+            "textValue": "WATERFALL!!!",
+            "textSizing": "custom",
+            "titleFontSize": 31,
+            "bodyFontSize": 18,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -965,7 +965,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#0000ff",
+              "surface": "#8000ff",
               "border": "#b8b8ff",
               "borderWidth": 3,
               "badge": "#00008a",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T18:07:19.433Z"
+  "updatedAt": "2027-01-02T18:07:27.141Z"
 }
