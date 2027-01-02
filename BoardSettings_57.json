@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798913026563,
+      "updatedAt": 1798913036216,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 149.1744,
-          "spawnHeight": 143.6064,
+          "spawnWidth": 148.32,
+          "spawnHeight": 143.6448,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "ROLL A D12",
-            "textValue": "DO THE CORRESPONDING PENALTY",
+            "titleValue": "",
+            "textValue": "DRINK THE %\nOF SKIN SHOWING ON YOUR AVATAR",
             "textSizing": "custom",
             "titleFontSize": 31,
-            "bodyFontSize": 17,
+            "bodyFontSize": 16,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -965,7 +965,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#000000",
+              "surface": "#0000ff",
               "border": "#b8b8ff",
               "borderWidth": 3,
               "badge": "#00008a",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 149.1744,
-            "height": 143.6064
+            "width": 148.32,
+            "height": 143.6448
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T18:03:46.711Z"
+  "updatedAt": "2027-01-02T18:03:56.420Z"
 }
