@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798912597742,
+      "updatedAt": 1798912641637,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 149.6064,
-          "spawnHeight": 143.6064,
+          "spawnWidth": 494.1609,
+          "spawnHeight": 605.7270000000001,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -945,10 +945,10 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "BUDDYSHOT",
+            "textValue": "",
             "textSizing": "auto",
-            "titleFontSize": 30.813813119999995,
-            "bodyFontSize": 23.9072688,
+            "titleFontSize": 50,
+            "bodyFontSize": 44,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -961,14 +961,14 @@
             "bodyLinethrough": false,
             "bodyLineHeight": 1.06,
             "bodyCharSpacing": 0,
-            "showNumber": true,
+            "showNumber": false,
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#0000ff",
+              "surface": "#ff0000",
               "border": "#b8b8ff",
-              "borderWidth": 3,
-              "badge": "#00008a",
+              "borderWidth": 5,
+              "badge": "#78350f",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
               "numberFill": "#ffffff",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 149.6064,
-            "height": 143.6064
+            "width": 494.1609,
+            "height": 605.7270000000001
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:56:37.909Z"
+  "updatedAt": "2027-01-02T17:57:21.784Z"
 }
