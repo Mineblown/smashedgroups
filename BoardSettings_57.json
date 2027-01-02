@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798912701456,
+      "updatedAt": 1798912714402,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "",
-            "textValue": "X2",
+            "textValue": "GIVE 3 TO A TEAM",
             "textSizing": "auto",
             "titleFontSize": 30.813813119999995,
             "bodyFontSize": 23.9072688,
@@ -965,7 +965,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff8000",
+              "surface": "#0000ff",
               "border": "#b8b8ff",
               "borderWidth": 3,
               "badge": "#00008a",
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:58:21.584Z"
+  "updatedAt": "2027-01-02T17:58:37.030Z"
 }
