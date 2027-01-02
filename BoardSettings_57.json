@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798913008961,
+      "updatedAt": 1798913014931,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.5024,
-          "spawnHeight": 143.62560000000002,
+          "spawnWidth": 148.69439999999997,
+          "spawnHeight": 143.6064,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "ROLL A D6",
-            "textValue": "1-5 TAKE 4\n6 MOVE BACK TO 14",
-            "textSizing": "custom",
-            "titleFontSize": 31,
-            "bodyFontSize": 13,
+            "titleValue": "",
+            "textValue": "GIVE 4 TO A TEAM",
+            "textSizing": "auto",
+            "titleFontSize": 30.813813119999995,
+            "bodyFontSize": 23.9072688,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -965,7 +965,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#408080",
+              "surface": "#0000ff",
               "border": "#b8b8ff",
               "borderWidth": 3,
               "badge": "#00008a",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.5024,
-            "height": 143.62560000000002
+            "width": 148.69439999999997,
+            "height": 143.6064
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T18:03:29.120Z"
+  "updatedAt": "2027-01-02T18:03:35.099Z"
 }
