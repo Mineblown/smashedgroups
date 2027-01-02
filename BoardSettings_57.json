@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798911865464,
+      "updatedAt": 1798911943484,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.69439999999997,
-          "spawnHeight": 143.6064,
+          "spawnWidth": 146.41920000000002,
+          "spawnHeight": 140.4672,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
-            "textValue": "CHUG \n5 s\nWITH SOMEONE",
-            "textSizing": "custom",
-            "titleFontSize": 31,
-            "bodyFontSize": 17,
+            "titleValue": "PENALTY 9",
+            "textValue": "GO BACK 2 Checkpoints",
+            "textSizing": "auto",
+            "titleFontSize": 30.144261119999996,
+            "bodyFontSize": 23.3877888,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -961,14 +961,14 @@
             "bodyLinethrough": false,
             "bodyLineHeight": 1.06,
             "bodyCharSpacing": 0,
-            "showNumber": true,
+            "showNumber": false,
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#0000ff",
+              "surface": "#000000",
               "border": "#b8b8ff",
               "borderWidth": 3,
-              "badge": "#00008a",
+              "badge": "#78350f",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
               "numberFill": "#ffffff",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.69439999999997,
-            "height": 143.6064
+            "width": 146.41920000000002,
+            "height": 140.4672
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:44:25.574Z"
+  "updatedAt": "2027-01-02T17:45:43.667Z"
 }
