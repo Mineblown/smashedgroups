@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798912647511,
+      "updatedAt": 1798912674400,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 494.1609,
-          "spawnHeight": 605.7270000000001,
+          "spawnWidth": 170.7642,
+          "spawnHeight": 143.5872,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
-            "textValue": "",
+            "titleValue": "CHECKPOINT",
+            "textValue": "TAKE 5",
             "textSizing": "auto",
-            "titleFontSize": 50,
-            "bodyFontSize": 44,
+            "titleFontSize": 30.8096928,
+            "bodyFontSize": 23.904072000000003,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -961,14 +961,14 @@
             "bodyLinethrough": false,
             "bodyLineHeight": 1.06,
             "bodyCharSpacing": 0,
-            "showNumber": false,
+            "showNumber": true,
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff0000",
+              "surface": "#e68fef",
               "border": "#b8b8ff",
-              "borderWidth": 5,
-              "badge": "#78350f",
+              "borderWidth": 3,
+              "badge": "#00008a",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
               "numberFill": "#ffffff",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 494.1609,
-            "height": 605.7270000000001
+            "width": 170.7642,
+            "height": 143.5872
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:57:27.666Z"
+  "updatedAt": "2027-01-02T17:57:54.586Z"
 }
