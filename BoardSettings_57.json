@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798912407606,
+      "updatedAt": 1798912507277,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 494.1609,
-          "spawnHeight": 605.7270000000001,
+          "spawnWidth": 199.2096,
+          "spawnHeight": 192.12789999999998,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
-            "textValue": "",
+            "titleValue": "START",
+            "textValue": "GROUPSHOT ",
             "textSizing": "auto",
-            "titleFontSize": 50,
-            "bodyFontSize": 44,
+            "titleFontSize": 41.21815761999999,
+            "bodyFontSize": 31.97960505,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -961,14 +961,14 @@
             "bodyLinethrough": false,
             "bodyLineHeight": 1.06,
             "bodyCharSpacing": 0,
-            "showNumber": false,
+            "showNumber": true,
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#ff0000",
+              "surface": "#0000ff",
               "border": "#b8b8ff",
-              "borderWidth": 5,
-              "badge": "#78350f",
+              "borderWidth": 3,
+              "badge": "#00008a",
               "titleFill": "#ffffff",
               "textFill": "#ffffff",
               "numberFill": "#ffffff",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 494.1609,
-            "height": 605.7270000000001
+            "width": 199.2096,
+            "height": 192.12789999999998
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:53:27.764Z"
+  "updatedAt": "2027-01-02T17:55:07.488Z"
 }
