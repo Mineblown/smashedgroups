@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798913120221,
+      "updatedAt": 1798913127274,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.69439999999997,
-          "spawnHeight": 143.6064,
+          "spawnWidth": 148.32,
+          "spawnHeight": 143.6448,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "",
-            "textValue": "GIVE 1 FOR EVERY LIGHT ON YOUR AVATAR",
-            "textSizing": "auto",
-            "titleFontSize": 30.813813119999995,
-            "bodyFontSize": 23.9072688,
+            "titleValue": "ROLL A D20",
+            "textValue": "GIVE WHAT YOU ROLL",
+            "textSizing": "custom",
+            "titleFontSize": 31,
+            "bodyFontSize": 19,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.69439999999997,
-            "height": 143.6064
+            "width": 148.32,
+            "height": 143.6448
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T18:05:20.457Z"
+  "updatedAt": "2027-01-02T18:05:27.468Z"
 }
