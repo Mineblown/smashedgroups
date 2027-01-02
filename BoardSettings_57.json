@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798912738797,
+      "updatedAt": 1798912744751,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -630,8 +630,8 @@
         },
         "quickPresetDefaults": {
           "shape": "roundedRect",
-          "spawnWidth": 148.5024,
-          "spawnHeight": 143.62560000000002,
+          "spawnWidth": 147.552,
+          "spawnHeight": 143.5872,
           "colorMode": "tools",
           "badgePosition": "bottomRight",
           "badgeShape": "circle"
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "ROLL A D6",
-            "textValue": "GIVE SOMEONE THE CORRESPONDING PENALTY",
+            "titleValue": "ROLL A D12",
+            "textValue": "DO THE CORESPONDING PENALTY",
             "textSizing": "custom",
             "titleFontSize": 31,
-            "bodyFontSize": 13,
+            "bodyFontSize": 17,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -965,7 +965,7 @@
             "badgePosition": "bottomRight",
             "badgeShape": "circle",
             "styleOverrides": {
-              "surface": "#800080",
+              "surface": "#000000",
               "border": "#b8b8ff",
               "borderWidth": 3,
               "badge": "#00008a",
@@ -976,8 +976,8 @@
             },
             "surfaceOpacity": 1,
             "styleLinkId": "",
-            "width": 148.5024,
-            "height": 143.62560000000002
+            "width": 147.552,
+            "height": 143.5872
           }
         },
         "connectorSettings": {
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:58:58.946Z"
+  "updatedAt": "2027-01-02T17:59:04.922Z"
 }
