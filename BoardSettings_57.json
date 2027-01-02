@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798913176084,
+      "updatedAt": 1798913181938,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -944,11 +944,11 @@
           "bonus": {
             "shape": "roundedRect",
             "colorMode": "tools",
-            "titleValue": "CHUG ",
-            "textValue": "5s",
-            "textSizing": "custom",
-            "titleFontSize": 31,
-            "bodyFontSize": 24,
+            "titleValue": "",
+            "textValue": "DRINK THE %\nOF SKIN SHOWING ON YOUR AVATAR",
+            "textSizing": "auto",
+            "titleFontSize": 30.817933439999997,
+            "bodyFontSize": 23.910465600000002,
             "titleFontWeight": "bold",
             "titleFontStyle": "italic",
             "titleUnderline": false,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T18:06:16.228Z"
+  "updatedAt": "2027-01-02T18:06:22.112Z"
 }
