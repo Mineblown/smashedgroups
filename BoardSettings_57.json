@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798911953084,
+      "updatedAt": 1798911956030,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "PENALTY 9",
-            "textValue": "GO BACK 2 CHECK",
+            "textValue": "GO BACK 2 CHECKPOINTS",
             "textSizing": "auto",
             "titleFontSize": 30.144261119999996,
             "bodyFontSize": 23.3877888,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:45:53.262Z"
+  "updatedAt": "2027-01-02T17:45:56.164Z"
 }
