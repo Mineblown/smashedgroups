@@ -7,7 +7,7 @@
       "id": "sp_msf4slyr_xdqfwy",
       "name": "Default",
       "createdAt": 1785876561459,
-      "updatedAt": 1798912101242,
+      "updatedAt": 1798912103153,
       "settings": {
         "version": 1,
         "toolStyles": {
@@ -945,7 +945,7 @@
             "shape": "roundedRect",
             "colorMode": "tools",
             "titleValue": "ROLL A D6",
-            "textValue": "1-2 GIVE4\n3-4 WATERFALL\n5",
+            "textValue": "1-2 GIVE4\n3-4 WATERFALL\n5-6",
             "textSizing": "auto",
             "titleFontSize": 30.822053760000003,
             "bodyFontSize": 23.913662400000003,
@@ -1022,5 +1022,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T17:48:21.432Z"
+  "updatedAt": "2027-01-02T17:48:23.289Z"
 }
